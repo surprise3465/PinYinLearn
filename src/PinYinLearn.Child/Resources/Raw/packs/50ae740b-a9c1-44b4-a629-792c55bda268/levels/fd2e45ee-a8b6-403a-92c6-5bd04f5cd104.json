@@ -1,0 +1,552 @@
+{
+  "levelId": "fd2e45ee-a8b6-403a-92c6-5bd04f5cd104",
+  "title": "第九关 · 出门去",
+  "subtitle": "交通与方向 · 复韵母与鼻韵母综合",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "爸爸开车，带我上街。我们经过一座桥，桥下有一条船。路上的灯亮了，前面就是车站。我们开得慢慢的，后面的车开得快。",
+    "fullAudioAssetId": "aud_381505e33fcfe715",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "爸爸开车，带我上街。",
+        "tokens": [
+          {
+            "char": "爸",
+            "pinyin": "bà"
+          },
+          {
+            "char": "爸",
+            "pinyin": "ba"
+          },
+          {
+            "char": "开",
+            "pinyin": "kāi"
+          },
+          {
+            "char": "车",
+            "pinyin": "chē"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "带",
+            "pinyin": "dài"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "街",
+            "pinyin": "jiē"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_5127835fffb924e3"
+      },
+      {
+        "id": "intro2",
+        "text": "我们经过一座桥，桥下有一条船。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "经",
+            "pinyin": "jīng"
+          },
+          {
+            "char": "过",
+            "pinyin": "guò"
+          },
+          {
+            "char": "一",
+            "pinyin": "yí"
+          },
+          {
+            "char": "座",
+            "pinyin": "zuò"
+          },
+          {
+            "char": "桥",
+            "pinyin": "qiáo"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "桥",
+            "pinyin": "qiáo"
+          },
+          {
+            "char": "下",
+            "pinyin": "xià"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "条",
+            "pinyin": "tiáo"
+          },
+          {
+            "char": "船",
+            "pinyin": "chuán"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_5aed0479b791788c"
+      },
+      {
+        "id": "intro3",
+        "text": "路上的灯亮了，前面就是车站。",
+        "tokens": [
+          {
+            "char": "路",
+            "pinyin": "lù"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "灯",
+            "pinyin": "dēng"
+          },
+          {
+            "char": "亮",
+            "pinyin": "liàng"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "前",
+            "pinyin": "qián"
+          },
+          {
+            "char": "面",
+            "pinyin": "miàn"
+          },
+          {
+            "char": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "char": "是",
+            "pinyin": "shì"
+          },
+          {
+            "char": "车",
+            "pinyin": "chē"
+          },
+          {
+            "char": "站",
+            "pinyin": "zhàn"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_2cf0ec5b7c7de9e5"
+      },
+      {
+        "id": "intro4",
+        "text": "我们开得慢慢的，后面的车开得快。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "开",
+            "pinyin": "kāi"
+          },
+          {
+            "char": "得",
+            "pinyin": "de"
+          },
+          {
+            "char": "慢",
+            "pinyin": "màn"
+          },
+          {
+            "char": "慢",
+            "pinyin": "màn"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "后",
+            "pinyin": "hòu"
+          },
+          {
+            "char": "面",
+            "pinyin": "miàn"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "车",
+            "pinyin": "chē"
+          },
+          {
+            "char": "开",
+            "pinyin": "kāi"
+          },
+          {
+            "char": "得",
+            "pinyin": "de"
+          },
+          {
+            "char": "快",
+            "pinyin": "kuài"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_0426cadec67cb6ae"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "che1",
+      "character": "车",
+      "pinyin": "chē",
+      "word": "汽车",
+      "wordTokens": [
+        {
+          "char": "汽",
+          "pinyin": "qì"
+        },
+        {
+          "char": "车",
+          "pinyin": "chē"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "交通",
+      "charToPinyinOptions": [
+        "chē",
+        "ché",
+        "chè"
+      ],
+      "pinyinToCharOptions": [
+        "车",
+        "船",
+        "路"
+      ],
+      "audioAssetId": "aud_6d4e63efe65ba539"
+    },
+    {
+      "id": "chuan2",
+      "character": "船",
+      "pinyin": "chuán",
+      "word": "小船",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "船",
+          "pinyin": "chuán"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "交通",
+      "charToPinyinOptions": [
+        "chuán",
+        "chuān",
+        "chuǎn"
+      ],
+      "pinyinToCharOptions": [
+        "船",
+        "车",
+        "路"
+      ],
+      "audioAssetId": "aud_d264d4ae845cd2e1"
+    },
+    {
+      "id": "lu4",
+      "character": "路",
+      "pinyin": "lù",
+      "word": "马路",
+      "wordTokens": [
+        {
+          "char": "马",
+          "pinyin": "mǎ"
+        },
+        {
+          "char": "路",
+          "pinyin": "lù"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "交通",
+      "charToPinyinOptions": [
+        "lù",
+        "lū",
+        "lú"
+      ],
+      "pinyinToCharOptions": [
+        "路",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_c5c4ed7a85c357c3"
+    },
+    {
+      "id": "qiao2",
+      "character": "桥",
+      "pinyin": "qiáo",
+      "word": "石桥",
+      "wordTokens": [
+        {
+          "char": "石",
+          "pinyin": "shí"
+        },
+        {
+          "char": "桥",
+          "pinyin": "qiáo"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "交通",
+      "charToPinyinOptions": [
+        "qiáo",
+        "qiāo",
+        "qiǎo"
+      ],
+      "pinyinToCharOptions": [
+        "桥",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_f80e9ec0a92f92c3"
+    },
+    {
+      "id": "jie1",
+      "character": "街",
+      "pinyin": "jiē",
+      "word": "大街",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "街",
+          "pinyin": "jiē"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "地点",
+      "charToPinyinOptions": [
+        "jiē",
+        "jié",
+        "jiè"
+      ],
+      "pinyinToCharOptions": [
+        "街",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_c315935246e860fa"
+    },
+    {
+      "id": "deng1",
+      "character": "灯",
+      "pinyin": "dēng",
+      "word": "路灯",
+      "wordTokens": [
+        {
+          "char": "路",
+          "pinyin": "lù"
+        },
+        {
+          "char": "灯",
+          "pinyin": "dēng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "交通",
+      "charToPinyinOptions": [
+        "dēng",
+        "déng",
+        "dèng"
+      ],
+      "pinyinToCharOptions": [
+        "灯",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_8389091ead6fedcd"
+    },
+    {
+      "id": "kuai4",
+      "character": "快",
+      "pinyin": "kuài",
+      "word": "快车",
+      "wordTokens": [
+        {
+          "char": "快",
+          "pinyin": "kuài"
+        },
+        {
+          "char": "车",
+          "pinyin": "chē"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "速度",
+      "charToPinyinOptions": [
+        "kuài",
+        "kuāi",
+        "kuái"
+      ],
+      "pinyinToCharOptions": [
+        "快",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_27aa5c8355bd7ea0"
+    },
+    {
+      "id": "man4",
+      "character": "慢",
+      "pinyin": "màn",
+      "word": "慢慢",
+      "wordTokens": [
+        {
+          "char": "慢",
+          "pinyin": "màn"
+        },
+        {
+          "char": "慢",
+          "pinyin": "màn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "速度",
+      "charToPinyinOptions": [
+        "màn",
+        "mān",
+        "mán"
+      ],
+      "pinyinToCharOptions": [
+        "慢",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_46ea015b4568a5b1"
+    },
+    {
+      "id": "qian2",
+      "character": "前",
+      "pinyin": "qián",
+      "word": "前面",
+      "wordTokens": [
+        {
+          "char": "前",
+          "pinyin": "qián"
+        },
+        {
+          "char": "面",
+          "pinyin": "miàn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "方向",
+      "charToPinyinOptions": [
+        "qián",
+        "qiān",
+        "qiǎn"
+      ],
+      "pinyinToCharOptions": [
+        "前",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_fc2f0fcb079bba5d"
+    },
+    {
+      "id": "hou4",
+      "character": "后",
+      "pinyin": "hòu",
+      "word": "后面",
+      "wordTokens": [
+        {
+          "char": "后",
+          "pinyin": "hòu"
+        },
+        {
+          "char": "面",
+          "pinyin": "miàn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "方向",
+      "charToPinyinOptions": [
+        "hòu",
+        "hōu",
+        "hóu"
+      ],
+      "pinyinToCharOptions": [
+        "后",
+        "车",
+        "船"
+      ],
+      "audioAssetId": "aud_2b8e74363469c6bd"
+    }
+  ]
+}

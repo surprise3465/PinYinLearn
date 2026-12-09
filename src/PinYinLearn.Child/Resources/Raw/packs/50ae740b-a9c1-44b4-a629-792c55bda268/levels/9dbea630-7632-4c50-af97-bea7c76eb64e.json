@@ -1,0 +1,552 @@
+{
+  "levelId": "9dbea630-7632-4c50-af97-bea7c76eb64e",
+  "title": "第十关 · 星星心愿",
+  "subtitle": "愿望与感谢 · 综合复习",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "今夜星光闪闪，我梦见自己许愿。我有一个小小的心愿，想送给朋友一份礼物。我们一起唱歌，一起说谢谢。大家都很快乐。",
+    "fullAudioAssetId": "aud_d745b3afe96e77e1",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "今夜星光闪闪，我梦见自己许愿。",
+        "tokens": [
+          {
+            "char": "今",
+            "pinyin": "jīn"
+          },
+          {
+            "char": "夜",
+            "pinyin": "yè"
+          },
+          {
+            "char": "星",
+            "pinyin": "xīng"
+          },
+          {
+            "char": "光",
+            "pinyin": "guāng"
+          },
+          {
+            "char": "闪",
+            "pinyin": "shǎn"
+          },
+          {
+            "char": "闪",
+            "pinyin": "shǎn"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "梦",
+            "pinyin": "mèng"
+          },
+          {
+            "char": "见",
+            "pinyin": "jiàn"
+          },
+          {
+            "char": "自",
+            "pinyin": "zì"
+          },
+          {
+            "char": "己",
+            "pinyin": "jǐ"
+          },
+          {
+            "char": "许",
+            "pinyin": "xǔ"
+          },
+          {
+            "char": "愿",
+            "pinyin": "yuàn"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_f32ab87d5b82d343"
+      },
+      {
+        "id": "intro2",
+        "text": "我有一个小小的心愿，想送给朋友一份礼物。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "一",
+            "pinyin": "yí"
+          },
+          {
+            "char": "个",
+            "pinyin": "gè"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "心",
+            "pinyin": "xīn"
+          },
+          {
+            "char": "愿",
+            "pinyin": "yuàn"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "想",
+            "pinyin": "xiǎng"
+          },
+          {
+            "char": "送",
+            "pinyin": "sòng"
+          },
+          {
+            "char": "给",
+            "pinyin": "gěi"
+          },
+          {
+            "char": "朋",
+            "pinyin": "péng"
+          },
+          {
+            "char": "友",
+            "pinyin": "you"
+          },
+          {
+            "char": "一",
+            "pinyin": "yí"
+          },
+          {
+            "char": "份",
+            "pinyin": "fèn"
+          },
+          {
+            "char": "礼",
+            "pinyin": "lǐ"
+          },
+          {
+            "char": "物",
+            "pinyin": "wù"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_9bec361f712eb979"
+      },
+      {
+        "id": "intro3",
+        "text": "我们一起唱歌，一起说谢谢。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "起",
+            "pinyin": "qǐ"
+          },
+          {
+            "char": "唱",
+            "pinyin": "chàng"
+          },
+          {
+            "char": "歌",
+            "pinyin": "gē"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "起",
+            "pinyin": "qǐ"
+          },
+          {
+            "char": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "char": "谢",
+            "pinyin": "xiè"
+          },
+          {
+            "char": "谢",
+            "pinyin": "xie"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_5f4f4fa1acd4be9c"
+      },
+      {
+        "id": "intro4",
+        "text": "大家都很快乐。",
+        "tokens": [
+          {
+            "char": "大",
+            "pinyin": "dà"
+          },
+          {
+            "char": "家",
+            "pinyin": "jiā"
+          },
+          {
+            "char": "都",
+            "pinyin": "dōu"
+          },
+          {
+            "char": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "char": "快",
+            "pinyin": "kuài"
+          },
+          {
+            "char": "乐",
+            "pinyin": "lè"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_6f11cbd15cc97db2"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "xing1",
+      "character": "星",
+      "pinyin": "xīng",
+      "word": "星星",
+      "wordTokens": [
+        {
+          "char": "星",
+          "pinyin": "xīng"
+        },
+        {
+          "char": "星",
+          "pinyin": "xing"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "愿望",
+      "charToPinyinOptions": [
+        "xīng",
+        "xíng",
+        "xìng"
+      ],
+      "pinyinToCharOptions": [
+        "星",
+        "光",
+        "梦"
+      ],
+      "audioAssetId": "aud_36f672a024213b8f"
+    },
+    {
+      "id": "guang1",
+      "character": "光",
+      "pinyin": "guāng",
+      "word": "月光",
+      "wordTokens": [
+        {
+          "char": "月",
+          "pinyin": "yuè"
+        },
+        {
+          "char": "光",
+          "pinyin": "guāng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "guāng",
+        "guáng",
+        "guàng"
+      ],
+      "pinyinToCharOptions": [
+        "光",
+        "星",
+        "梦"
+      ],
+      "audioAssetId": "aud_b88ad55ddb0380fd"
+    },
+    {
+      "id": "meng4",
+      "character": "梦",
+      "pinyin": "mèng",
+      "word": "做梦",
+      "wordTokens": [
+        {
+          "char": "做",
+          "pinyin": "zuò"
+        },
+        {
+          "char": "梦",
+          "pinyin": "mèng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "愿望",
+      "charToPinyinOptions": [
+        "mèng",
+        "mēng",
+        "méng"
+      ],
+      "pinyinToCharOptions": [
+        "梦",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_b3f262f3e41149d4"
+    },
+    {
+      "id": "le4",
+      "character": "乐",
+      "pinyin": "lè",
+      "word": "快乐",
+      "wordTokens": [
+        {
+          "char": "快",
+          "pinyin": "kuài"
+        },
+        {
+          "char": "乐",
+          "pinyin": "lè"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "感受",
+      "charToPinyinOptions": [
+        "lè",
+        "lē",
+        "lé"
+      ],
+      "pinyinToCharOptions": [
+        "乐",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_820a3c7ea84fe139"
+    },
+    {
+      "id": "song4",
+      "character": "送",
+      "pinyin": "sòng",
+      "word": "送花",
+      "wordTokens": [
+        {
+          "char": "送",
+          "pinyin": "sòng"
+        },
+        {
+          "char": "花",
+          "pinyin": "huā"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "sòng",
+        "sōng",
+        "sóng"
+      ],
+      "pinyinToCharOptions": [
+        "送",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_da9b6a8c18139499"
+    },
+    {
+      "id": "wu4",
+      "character": "物",
+      "pinyin": "wù",
+      "word": "礼物",
+      "wordTokens": [
+        {
+          "char": "礼",
+          "pinyin": "lǐ"
+        },
+        {
+          "char": "物",
+          "pinyin": "wù"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "愿望",
+      "charToPinyinOptions": [
+        "wù",
+        "wū",
+        "wú"
+      ],
+      "pinyinToCharOptions": [
+        "物",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_528998b98436567b"
+    },
+    {
+      "id": "xin1",
+      "character": "心",
+      "pinyin": "xīn",
+      "word": "开心",
+      "wordTokens": [
+        {
+          "char": "开",
+          "pinyin": "kāi"
+        },
+        {
+          "char": "心",
+          "pinyin": "xīn"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "感受",
+      "charToPinyinOptions": [
+        "xīn",
+        "xín",
+        "xìn"
+      ],
+      "pinyinToCharOptions": [
+        "心",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_daf90d21d9c3b8d8"
+    },
+    {
+      "id": "yuan4",
+      "character": "愿",
+      "pinyin": "yuàn",
+      "word": "心愿",
+      "wordTokens": [
+        {
+          "char": "心",
+          "pinyin": "xīn"
+        },
+        {
+          "char": "愿",
+          "pinyin": "yuàn"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "愿望",
+      "charToPinyinOptions": [
+        "yuàn",
+        "yuān",
+        "yuán"
+      ],
+      "pinyinToCharOptions": [
+        "愿",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_ac50bce8db78893a"
+    },
+    {
+      "id": "xie4",
+      "character": "谢",
+      "pinyin": "xiè",
+      "word": "谢谢",
+      "wordTokens": [
+        {
+          "char": "谢",
+          "pinyin": "xiè"
+        },
+        {
+          "char": "谢",
+          "pinyin": "xie"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "表达",
+      "charToPinyinOptions": [
+        "xiè",
+        "xiē",
+        "xié"
+      ],
+      "pinyinToCharOptions": [
+        "谢",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_119153420d55f0cd"
+    },
+    {
+      "id": "you3",
+      "character": "友",
+      "pinyin": "yǒu",
+      "word": "友好",
+      "wordTokens": [
+        {
+          "char": "友",
+          "pinyin": "yǒu"
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "表达",
+      "charToPinyinOptions": [
+        "yǒu",
+        "yōu",
+        "yòu"
+      ],
+      "pinyinToCharOptions": [
+        "友",
+        "星",
+        "光"
+      ],
+      "audioAssetId": "aud_41815b420a6fe055"
+    }
+  ]
+}

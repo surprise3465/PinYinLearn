@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:PinYinLearn.Child.Converters"
+             x:Class="PinYinLearn.Child.MainPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource Cream}">
+
+    <ContentPage.Resources>
+        <converters:IntEqualsConverter x:Key="IntEquals" />
+
+        <!-- 故事句子：目标字用琥珀色标出来 -->
+        <DataTemplate x:Key="SmallTokenTemplate">
+            <VerticalStackLayout Margin="0,0,8,2" Spacing="0">
+                <Label Text="{Binding Pinyin}"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Primary}"
+                       HorizontalTextAlignment="Center">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding Pinyin}" Value="">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+                <Label Text="{Binding Char}"
+                       FontSize="38"
+                       TextColor="{StaticResource Ink}"
+                       HorizontalTextAlignment="Center">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding IsTarget}" Value="True">
+                            <Setter Property="TextColor" Value="{StaticResource Amber}" />
+                            <Setter Property="FontAttributes" Value="Bold" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </VerticalStackLayout>
+        </DataTemplate>
+
+        <!-- 字词卡：整词 + 整词拼音，两者字号一致 -->
+        <DataTemplate x:Key="WordCharTemplate">
+            <Label Text="{Binding Char}"
+                   FontSize="40"
+                   TextColor="{StaticResource Ink}"
+                   HorizontalTextAlignment="Center">
+                <Label.Triggers>
+                    <DataTrigger TargetType="Label" Binding="{Binding IsTarget}" Value="True">
+                        <Setter Property="TextColor" Value="{StaticResource Amber}" />
+                        <Setter Property="FontAttributes" Value="Bold" />
+                    </DataTrigger>
+                </Label.Triggers>
+            </Label>
+        </DataTemplate>
+
+        <!-- 答题题干：显示整个词，要考的字变色 -->
+        <DataTemplate x:Key="QuizWordTokenTemplate">
+            <Label Text="{Binding Char}"
+                   FontSize="110"
+                   TextColor="{StaticResource Ink}"
+                   Margin="4,0"
+                   VerticalOptions="Center">
+                <Label.Triggers>
+                    <DataTrigger TargetType="Label" Binding="{Binding IsTarget}" Value="True">
+                        <Setter Property="TextColor" Value="{StaticResource Amber}" />
+                        <Setter Property="FontAttributes" Value="Bold" />
+                    </DataTrigger>
+                </Label.Triggers>
+            </Label>
+        </DataTemplate>
+
+        <!-- 跟读：整词 + 拼音 -->
+        <DataTemplate x:Key="ReadTokenTemplate">
+            <VerticalStackLayout Margin="0,0,10,0" Spacing="0">
+                <Label Text="{Binding Pinyin}"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Primary}"
+                       HorizontalTextAlignment="Center">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding Pinyin}" Value="">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+                <Label Text="{Binding Char}"
+                       FontSize="72"
+                       TextColor="{StaticResource Ink}"
+                       HorizontalTextAlignment="Center">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding IsTarget}" Value="True">
+                            <Setter Property="TextColor" Value="{StaticResource Amber}" />
+                            <Setter Property="FontAttributes" Value="Bold" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </VerticalStackLayout>
+        </DataTemplate>
+
+        <DataTemplate x:Key="StorySentenceTemplate">
+            <Border Style="{StaticResource CardFrame}" Margin="0,0,0,10">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <FlexLayout BindableLayout.ItemsSource="{Binding Tokens}"
+                                BindableLayout.ItemTemplate="{StaticResource SmallTokenTemplate}"
+                                Wrap="Wrap"
+                                AlignItems="End"
+                                VerticalOptions="Center" />
+                    <ImageButton Grid.Column="1"
+                                 Source="icon_play.png"
+                                 Aspect="AspectFit"
+                                 WidthRequest="56"
+                                 HeightRequest="56"
+                                 CornerRadius="18"
+                                 Padding="12"
+                                 BackgroundColor="{StaticResource PrimarySoft}"
+                                 VerticalOptions="Center"
+                                 Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.PlaySentenceCommand}"
+                                 CommandParameter="{Binding}" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="WordCardTemplate">
+            <Border Style="{StaticResource CardFrame}">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer
+                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.PlayCardCommand}"
+                        CommandParameter="{Binding}" />
+                </Border.GestureRecognizers>
+                <VerticalStackLayout Spacing="6">
+                    <HorizontalStackLayout Spacing="8">
+                        <Border BackgroundColor="{StaticResource PrimarySoft}"
+                                StrokeThickness="0"
+                                Padding="10,3"
+                                StrokeShape="RoundRectangle 10">
+                            <Label Text="{Binding Category}" FontSize="17" TextColor="{StaticResource Primary}" />
+                        </Border>
+                        <Image Source="icon_play.png" WidthRequest="20" HeightRequest="20" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <Label Text="{Binding WordPinyin}"
+                           FontSize="36"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource Primary}"
+                           HorizontalTextAlignment="Center" />
+                    <FlexLayout BindableLayout.ItemsSource="{Binding WordTokens}"
+                                BindableLayout.ItemTemplate="{StaticResource WordCharTemplate}"
+                                Wrap="Wrap"
+                                JustifyContent="Center" />
+                </VerticalStackLayout>
+            </Border>
+        </DataTemplate>
+
+        <Style x:Key="QuizOptionStyle" TargetType="Button">
+            <Setter Property="FontSize" Value="42" />
+            <Setter Property="FontAttributes" Value="Bold" />
+            <Setter Property="HeightRequest" Value="118" />
+            <Setter Property="CornerRadius" Value="24" />
+            <Setter Property="Margin" Value="8" />
+            <Setter Property="BackgroundColor" Value="{StaticResource Paper}" />
+            <Setter Property="TextColor" Value="{StaticResource Ink}" />
+            <Setter Property="BorderColor" Value="{StaticResource Line}" />
+            <Setter Property="BorderWidth" Value="3" />
+            <Style.Triggers>
+                <DataTrigger TargetType="Button" Binding="{Binding State}" Value="correct">
+                    <Setter Property="BackgroundColor" Value="{StaticResource Success}" />
+                    <Setter Property="TextColor" Value="White" />
+                </DataTrigger>
+                <DataTrigger TargetType="Button" Binding="{Binding State}" Value="wrong">
+                    <Setter Property="BackgroundColor" Value="{StaticResource Danger}" />
+                    <Setter Property="TextColor" Value="White" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="TabButtonStyle" TargetType="Border">
+            <Setter Property="BackgroundColor" Value="White" />
+            <Setter Property="Stroke" Value="{StaticResource Line}" />
+            <Setter Property="StrokeThickness" Value="2" />
+            <Setter Property="Margin" Value="5,0" />
+            <Setter Property="StrokeShape" Value="RoundRectangle 18" />
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid>
+        <Image Source="ui_background.jpg" Aspect="AspectFill" InputTransparent="True" />
+        <BoxView Color="{StaticResource Cream}" Opacity="0.72" InputTransparent="True" />
+
+        <Grid x:Name="LoadingPanel" ZIndex="20">
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="20" Padding="40">
+                <ActivityIndicator IsRunning="True"
+                                   Color="{StaticResource Primary}"
+                                   HeightRequest="64"
+                                   WidthRequest="64" />
+                <Label x:Name="StatusLabel"
+                       FontSize="24"
+                       TextColor="{StaticResource Muted}"
+                       HorizontalTextAlignment="Center"
+                       LineHeight="1.5" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <Grid x:Name="ContentRoot"
+              RowDefinitions="Auto,*,Auto"
+              Padding="24,12,24,8"
+              RowSpacing="8"
+              IsVisible="False">
+
+            <Border Grid.Row="0" Style="{StaticResource CardFrame}" Padding="18,10">
+                <Grid ColumnDefinitions="*,Auto">
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="{Binding LevelTitle}" Style="{StaticResource PageTitle}" FontSize="28" />
+                        <Label Text="{Binding LevelSubtitle}" Style="{StaticResource PageSubtitle}" FontSize="16" />
+                    </VerticalStackLayout>
+                    <HorizontalStackLayout Grid.Column="1" Spacing="18" VerticalOptions="Center">
+                        <Button x:Name="LevelButton"
+                                Text="第 1 / 10 关"
+                                Style="{StaticResource SecondaryButton}"
+                                ImageSource="icon_arrow_down.png"
+                                ContentLayout="Right,6"
+                                HeightRequest="44"
+                                FontSize="17"
+                                Padding="14,0"
+                                VerticalOptions="Center"
+                                Clicked="LevelPicker_Click" />
+                        <Border BackgroundColor="{StaticResource AmberSoft}"
+                                StrokeThickness="0"
+                                Padding="18,8"
+                                StrokeShape="RoundRectangle 16">
+                            <HorizontalStackLayout Spacing="8">
+                                <Image Source="icon_star.png" WidthRequest="26" HeightRequest="26" />
+                                <Label Text="{Binding Stars}" FontSize="26" FontAttributes="Bold" TextColor="#92400E" />
+                            </HorizontalStackLayout>
+                        </Border>
+                        <VerticalStackLayout WidthRequest="220" Spacing="4" VerticalOptions="Center">
+                            <Label Text="{Binding ProgressPercent, StringFormat='本关进度 {0:0}%'}"
+                                   FontSize="17"
+                                   TextColor="{StaticResource Muted}" />
+                            <ProgressBar Progress="{Binding ProgressFraction}"
+                                         ProgressColor="{StaticResource Primary}"
+                                         HeightRequest="14" />
+                        </VerticalStackLayout>
+                    </HorizontalStackLayout>
+                </Grid>
+            </Border>
+
+            <!-- 故事导入 -->
+            <ScrollView Grid.Row="1" IsVisible="{Binding SelectedTabIndex, Converter={StaticResource IntEquals}, ConverterParameter=0}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="先听一个小故事" Style="{StaticResource SectionTitle}" />
+                    <Border Style="{StaticResource CardFrame}" BackgroundColor="#FBF9F4">
+                        <VerticalStackLayout Spacing="12">
+                            <Label FormattedText="{Binding IntroFormattedText}"
+                                   FontSize="26"
+                                   MaximumWidthRequest="1000"
+                                   HorizontalOptions="Start"
+                                   LineHeight="1.7" />
+                            <Button Text="听整段故事"
+                                    Style="{StaticResource SecondaryButton}"
+                                    ImageSource="icon_speaker.png"
+                                    ContentLayout="Left,8"
+                                    HorizontalOptions="Start"
+                                    Command="{Binding PlayIntroFullCommand}" />
+                        </VerticalStackLayout>
+                    </Border>
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding IntroSentences}"
+                                         BindableLayout.ItemTemplate="{StaticResource StorySentenceTemplate}"
+                                         Spacing="0"
+                                         Margin="0,8,0,0" />
+                    <Button Text="开始字词卡"
+                            Style="{StaticResource PrimaryButton}"
+                            ImageSource="icon_arrow_right_white.png"
+                            ContentLayout="Right,8"
+                            HorizontalOptions="Fill"
+                            Margin="0,8,0,0"
+                            Command="{Binding GoToCardsCommand}" />
+                </VerticalStackLayout>
+            </ScrollView>
+
+            <!-- 字词卡 -->
+            <CollectionView Grid.Row="1"
+                            IsVisible="{Binding SelectedTabIndex, Converter={StaticResource IntEquals}, ConverterParameter=1}"
+                            ItemsSource="{Binding Cards}"
+                            ItemTemplate="{StaticResource WordCardTemplate}"
+                            SelectionMode="None">
+                <CollectionView.Header>
+                    <Label Text="点一点，听词语" Style="{StaticResource SectionTitle}" Margin="0,0,0,4" />
+                </CollectionView.Header>
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical"
+                                     Span="4"
+                                     HorizontalItemSpacing="10"
+                                     VerticalItemSpacing="10" />
+                </CollectionView.ItemsLayout>
+            </CollectionView>
+
+            <!-- 看字选拼音 -->
+            <Grid Grid.Row="1"
+                  RowDefinitions="Auto,*"
+                  RowSpacing="8"
+                  IsVisible="{Binding SelectedTabIndex, Converter={StaticResource IntEquals}, ConverterParameter=2}">
+                <VerticalStackLayout Spacing="4">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="看词，选出加点字的拼音" Style="{StaticResource SectionTitle}" />
+                        <Label Grid.Column="1"
+                               Text="{Binding CharQuizStageText}"
+                               FontSize="18"
+                               TextColor="{StaticResource Primary}"
+                               VerticalOptions="Center" />
+                    </Grid>
+                    <ProgressBar Progress="{Binding CharQuizFraction}"
+                                 ProgressColor="{StaticResource Primary}"
+                                 HeightRequest="10" />
+                </VerticalStackLayout>
+
+                <Grid Grid.Row="1">
+                    <Border Style="{StaticResource CardFrame}"
+                            Padding="20,14"
+                            IsVisible="{Binding IsCharQuizRunning}">
+                        <Grid RowDefinitions="*,Auto,Auto" RowSpacing="8">
+                            <FlexLayout Grid.Row="0"
+                                        BindableLayout.ItemsSource="{Binding CharQuizWordTokens}"
+                                        BindableLayout.ItemTemplate="{StaticResource QuizWordTokenTemplate}"
+                                        Wrap="Wrap"
+                                        JustifyContent="Center"
+                                        AlignItems="Center"
+                                        VerticalOptions="Center" />
+                            <FlexLayout Grid.Row="1"
+                                        BindableLayout.ItemsSource="{Binding CharQuizOptions}"
+                                        Wrap="Wrap"
+                                        JustifyContent="Center">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Text="{Binding Text}"
+                                                Style="{StaticResource QuizOptionStyle}"
+                                                WidthRequest="320"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.AnswerCharQuizCommand}"
+                                                CommandParameter="{Binding}" />
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </FlexLayout>
+                            <HorizontalStackLayout Grid.Row="2"
+                                                   Spacing="14"
+                                                   HeightRequest="60"
+                                                   HorizontalOptions="Center"
+                                                   VerticalOptions="Center">
+                                <Label Text="{Binding CharQuizFeedback}"
+                                       FontSize="22"
+                                       TextColor="{StaticResource Primary}"
+                                       VerticalOptions="Center"
+                                       LineBreakMode="NoWrap" />
+                                <Button Text="下一题"
+                                        Style="{StaticResource PrimaryButton}"
+                                        ImageSource="icon_arrow_right_white.png"
+                                        ContentLayout="Right,6"
+                                        HeightRequest="52"
+                                        FontSize="19"
+                                        Padding="18,0"
+                                        VerticalOptions="Center"
+                                        IsVisible="{Binding CharQuizAnswered}"
+                                        Command="{Binding NextCharQuizCommand}" />
+                            </HorizontalStackLayout>
+                        </Grid>
+                    </Border>
+
+                    <Border Style="{StaticResource CardFrame}"
+                            IsVisible="{Binding IsCharQuizComplete}">
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                            <Image Source="star_tile.png" WidthRequest="72" HeightRequest="72" />
+                            <Label Text="识字完成！" FontSize="34" FontAttributes="Bold" TextColor="{StaticResource Ink}" HorizontalTextAlignment="Center" />
+                            <Label Text="{Binding CharQuizStageText}" FontSize="22" TextColor="{StaticResource Primary}" HorizontalTextAlignment="Center" />
+                            <Button Text="进入识拼音"
+                                    Style="{StaticResource PrimaryButton}"
+                                    ImageSource="icon_arrow_right_white.png"
+                                    ContentLayout="Right,8"
+                                    Margin="0,7,0,0"
+                                    Command="{Binding SelectTabCommand}"
+                                    CommandParameter="3" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- 看拼音选字 -->
+            <Grid Grid.Row="1"
+                  RowDefinitions="Auto,*"
+                  RowSpacing="8"
+                  IsVisible="{Binding SelectedTabIndex, Converter={StaticResource IntEquals}, ConverterParameter=3}">
+                <VerticalStackLayout Spacing="4">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="看拼音，选出对应的字" Style="{StaticResource SectionTitle}" />
+                        <Label Grid.Column="1"
+                               Text="{Binding PinyinQuizStageText}"
+                               FontSize="18"
+                               TextColor="{StaticResource Primary}"
+                               VerticalOptions="Center" />
+                    </Grid>
+                    <ProgressBar Progress="{Binding PinyinQuizFraction}"
+                                 ProgressColor="{StaticResource Primary}"
+                                 HeightRequest="10" />
+                </VerticalStackLayout>
+
+                <Grid Grid.Row="1">
+                    <Border Style="{StaticResource CardFrame}"
+                            Padding="20,14"
+                            IsVisible="{Binding IsPinyinQuizRunning}">
+                        <Grid RowDefinitions="*,Auto,Auto" RowSpacing="8">
+                            <Label Grid.Row="0"
+                                   Text="{Binding PinyinQuizPrompt}"
+                                   FontSize="90"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource Primary}"
+                                   HorizontalTextAlignment="Center"
+                                   VerticalOptions="Center" />
+                            <FlexLayout Grid.Row="1"
+                                        BindableLayout.ItemsSource="{Binding PinyinQuizOptions}"
+                                        Wrap="Wrap"
+                                        JustifyContent="Center">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Text="{Binding Text}"
+                                                Style="{StaticResource QuizOptionStyle}"
+                                                WidthRequest="320"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.AnswerPinyinQuizCommand}"
+                                                CommandParameter="{Binding}" />
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </FlexLayout>
+                            <HorizontalStackLayout Grid.Row="2"
+                                                   Spacing="14"
+                                                   HeightRequest="60"
+                                                   HorizontalOptions="Center"
+                                                   VerticalOptions="Center">
+                                <Label Text="{Binding PinyinQuizFeedback}"
+                                       FontSize="22"
+                                       TextColor="{StaticResource Primary}"
+                                       VerticalOptions="Center"
+                                       LineBreakMode="NoWrap" />
+                                <Button Text="下一题"
+                                        Style="{StaticResource PrimaryButton}"
+                                        ImageSource="icon_arrow_right_white.png"
+                                        ContentLayout="Right,6"
+                                        HeightRequest="52"
+                                        FontSize="19"
+                                        Padding="18,0"
+                                        VerticalOptions="Center"
+                                        IsVisible="{Binding PinyinQuizAnswered}"
+                                        Command="{Binding NextPinyinQuizCommand}" />
+                            </HorizontalStackLayout>
+                        </Grid>
+                    </Border>
+
+                    <Border Style="{StaticResource CardFrame}"
+                            IsVisible="{Binding IsPinyinQuizComplete}">
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                            <Image Source="star_tile.png" WidthRequest="72" HeightRequest="72" />
+                            <Label Text="识拼音完成！" FontSize="34" FontAttributes="Bold" TextColor="{StaticResource Ink}" HorizontalTextAlignment="Center" />
+                            <Label Text="{Binding PinyinQuizStageText}" FontSize="22" TextColor="{StaticResource Primary}" HorizontalTextAlignment="Center" />
+                            <Button Text="进入跟读"
+                                    Style="{StaticResource PrimaryButton}"
+                                    ImageSource="icon_arrow_right_white.png"
+                                    ContentLayout="Right,8"
+                                    Margin="0,7,0,0"
+                                    Command="{Binding SelectTabCommand}"
+                                    CommandParameter="4" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- 读一读 -->
+            <Grid Grid.Row="1"
+                  RowDefinitions="Auto,*"
+                  RowSpacing="8"
+                  IsVisible="{Binding SelectedTabIndex, Converter={StaticResource IntEquals}, ConverterParameter=4}">
+                <VerticalStackLayout Spacing="4">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="跟着读一读" Style="{StaticResource SectionTitle}" />
+                        <Label Grid.Column="1"
+                               Text="{Binding ReadStageText}"
+                               FontSize="18"
+                               TextColor="{StaticResource Primary}"
+                               VerticalOptions="Center" />
+                    </Grid>
+                    <ProgressBar Progress="{Binding ReadFraction}"
+                                 ProgressColor="{StaticResource Primary}"
+                                 HeightRequest="10" />
+                </VerticalStackLayout>
+
+                <Grid Grid.Row="1">
+                    <ScrollView IsVisible="{Binding IsReadRunning}">
+                        <Border Style="{StaticResource CardFrame}" Padding="20,14" VerticalOptions="Start">
+                            <VerticalStackLayout Spacing="12">
+                                <FlexLayout BindableLayout.ItemsSource="{Binding CurrentReadCard.WordTokens}"
+                                            BindableLayout.ItemTemplate="{StaticResource ReadTokenTemplate}"
+                                            Wrap="Wrap"
+                                            JustifyContent="Center" />
+                                <HorizontalStackLayout Spacing="16" HorizontalOptions="Center">
+                                    <Button Text="听一遍"
+                                            Style="{StaticResource SecondaryButton}"
+                                            ImageSource="icon_speaker.png"
+                                            ContentLayout="Left,8"
+                                            Command="{Binding PlayReadCommand}" />
+                                    <Button Text="读对了"
+                                            Style="{StaticResource PrimaryButton}"
+                                            ImageSource="icon_check_white.png"
+                                            ContentLayout="Left,8"
+                                            Command="{Binding ReadCorrectCommand}" />
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="14"
+                                                       HeightRequest="60"
+                                                       HorizontalOptions="Center"
+                                                       VerticalOptions="Center">
+                                    <Label Text="{Binding ReadFeedback}"
+                                           FontSize="22"
+                                           TextColor="{StaticResource Primary}"
+                                           VerticalOptions="Center"
+                                           LineBreakMode="NoWrap" />
+                                    <Button Text="下一个"
+                                            Style="{StaticResource PrimaryButton}"
+                                            ImageSource="icon_arrow_right_white.png"
+                                            ContentLayout="Right,6"
+                                            HeightRequest="52"
+                                            FontSize="19"
+                                            Padding="18,0"
+                                            VerticalOptions="Center"
+                                            IsVisible="{Binding ReadAnswered}"
+                                            Command="{Binding NextReadCommand}" />
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </Border>
+                    </ScrollView>
+
+                    <Border Style="{StaticResource CardFrame}"
+                            IsVisible="{Binding IsReadComplete}">
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                            <Image Source="star_tile.png" WidthRequest="72" HeightRequest="72" />
+                            <Label Text="{Binding ReadCompletionTitle}" FontSize="34" FontAttributes="Bold" TextColor="{StaticResource Ink}" HorizontalTextAlignment="Center" />
+                            <Label Text="{Binding ReadStageText}" FontSize="22" TextColor="{StaticResource Primary}" HorizontalTextAlignment="Center" />
+                            <Label Text="{Binding NextLevelHint}"
+                                   FontSize="19"
+                                   TextColor="{StaticResource Primary}"
+                                   HorizontalTextAlignment="Center" />
+                            <HorizontalStackLayout Spacing="12" HorizontalOptions="Center" Margin="0,7,0,0">
+                                <Button Text="{Binding NextLevelButtonText}"
+                                        Style="{StaticResource PrimaryButton}"
+                                        ImageSource="icon_arrow_right_white.png"
+                                        ContentLayout="Right,8"
+                                        Clicked="NextLevel_Click" />
+                                <Button Text="回去补一补"
+                                        Style="{StaticResource SecondaryButton}"
+                                        IsVisible="{Binding IsLevelIncomplete}"
+                                        Command="{Binding GoToIncompleteStageCommand}" />
+                                <Button Text="重学本关"
+                                        Style="{StaticResource SecondaryButton}"
+                                        ImageSource="icon_replay.png"
+                                        ContentLayout="Left,6"
+                                        IsVisible="{Binding IsLevelComplete}"
+                                        Clicked="ResetLevel_Click" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- 底部导航：左图标 + 右文字 -->
+            <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*,*" HeightRequest="88" Margin="0,2,0,0">
+                <Border Grid.Column="0" Style="{StaticResource TabButtonStyle}">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding IsStoryTab}" Value="True">
+                            <Setter Property="BackgroundColor" Value="{StaticResource PrimarySoft}" />
+                            <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                            <Setter Property="StrokeThickness" Value="4" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectTabCommand}" CommandParameter="0" />
+                    </Border.GestureRecognizers>
+                    <HorizontalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                        <Image Source="tab_story.png" WidthRequest="34" HeightRequest="34" VerticalOptions="Center" />
+                        <Label Text="故事" FontSize="20" FontAttributes="Bold" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource TabButtonStyle}">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding IsCardsTab}" Value="True">
+                            <Setter Property="BackgroundColor" Value="{StaticResource PrimarySoft}" />
+                            <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                            <Setter Property="StrokeThickness" Value="4" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectTabCommand}" CommandParameter="1" />
+                    </Border.GestureRecognizers>
+                    <HorizontalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                        <Image Source="tab_cards.png" WidthRequest="34" HeightRequest="34" VerticalOptions="Center" />
+                        <Label Text="字词卡" FontSize="20" FontAttributes="Bold" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border Grid.Column="2" Style="{StaticResource TabButtonStyle}">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding IsCharQuizTab}" Value="True">
+                            <Setter Property="BackgroundColor" Value="{StaticResource PrimarySoft}" />
+                            <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                            <Setter Property="StrokeThickness" Value="4" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectTabCommand}" CommandParameter="2" />
+                    </Border.GestureRecognizers>
+                    <HorizontalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                        <Image Source="tab_char.png" WidthRequest="34" HeightRequest="34" VerticalOptions="Center" />
+                        <Label Text="识字" FontSize="20" FontAttributes="Bold" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border Grid.Column="3" Style="{StaticResource TabButtonStyle}">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding IsPinyinQuizTab}" Value="True">
+                            <Setter Property="BackgroundColor" Value="{StaticResource PrimarySoft}" />
+                            <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                            <Setter Property="StrokeThickness" Value="4" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectTabCommand}" CommandParameter="3" />
+                    </Border.GestureRecognizers>
+                    <HorizontalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                        <Image Source="tab_pinyin.png" WidthRequest="34" HeightRequest="34" VerticalOptions="Center" />
+                        <Label Text="识拼音" FontSize="20" FontAttributes="Bold" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+                <Border Grid.Column="4" Style="{StaticResource TabButtonStyle}">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding IsReadTab}" Value="True">
+                            <Setter Property="BackgroundColor" Value="{StaticResource PrimarySoft}" />
+                            <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                            <Setter Property="StrokeThickness" Value="4" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectTabCommand}" CommandParameter="4" />
+                    </Border.GestureRecognizers>
+                    <HorizontalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8">
+                        <Image Source="tab_read.png" WidthRequest="34" HeightRequest="34" VerticalOptions="Center" />
+                        <Label Text="跟读" FontSize="20" FontAttributes="Bold" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+            </Grid>
+        </Grid>
+
+        <!-- 选关面板 -->
+        <Grid x:Name="LevelPicker" IsVisible="False" BackgroundColor="#99000000" ZIndex="30">
+            <Border Style="{StaticResource CardFrame}"
+                    WidthRequest="1100"
+                    HeightRequest="520"
+                    Padding="26,20"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center">
+                <Grid RowDefinitions="Auto,*,Auto" RowSpacing="10">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="选择关卡" FontSize="30" FontAttributes="Bold" TextColor="{StaticResource Ink}" VerticalOptions="Center" />
+                        <Button Grid.Column="1"
+                                Text="关闭"
+                                Style="{StaticResource SecondaryButton}"
+                                ImageSource="icon_close.png"
+                                ContentLayout="Left,6"
+                                HeightRequest="44"
+                                FontSize="17"
+                                Padding="16,0"
+                                VerticalOptions="Center"
+                                Clicked="CloseLevelPicker_Click" />
+                    </Grid>
+                    <Grid x:Name="LevelGrid"
+                          Grid.Row="1"
+                          RowSpacing="10"
+                          ColumnSpacing="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                    </Grid>
+                    <Label x:Name="LevelCountText"
+                           Grid.Row="2"
+                           Text="共 10 关"
+                           FontSize="14"
+                           TextColor="{StaticResource Muted}"
+                           HorizontalOptions="End" />
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</ContentPage>

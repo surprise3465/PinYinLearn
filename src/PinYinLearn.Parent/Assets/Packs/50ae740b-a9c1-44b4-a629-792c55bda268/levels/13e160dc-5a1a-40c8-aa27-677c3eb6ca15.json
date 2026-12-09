@@ -1,0 +1,532 @@
+{
+  "levelId": "13e160dc-5a1a-40c8-aa27-677c3eb6ca15",
+  "title": "第二关 · 动物朋友",
+  "subtitle": "动物朋友 · 常见声母 b p m f d t n l",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "小猫和小狗是好朋友。小兔和小羊在草地上跑，小熊在旁边看。小鸟和小鱼也来了。小马、小牛和小鸭一起唱歌。",
+    "fullAudioAssetId": "aud_74d1cb68122aeedb",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "小猫和小狗是好朋友。",
+        "tokens": [
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "猫",
+            "pinyin": "māo"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "狗",
+            "pinyin": "gǒu"
+          },
+          {
+            "char": "是",
+            "pinyin": "shì"
+          },
+          {
+            "char": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "char": "朋",
+            "pinyin": "péng"
+          },
+          {
+            "char": "友",
+            "pinyin": "you"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_72d06b770c3f1715"
+      },
+      {
+        "id": "intro2",
+        "text": "小兔和小羊在草地上跑，小熊在旁边看。",
+        "tokens": [
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "兔",
+            "pinyin": "tù"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "羊",
+            "pinyin": "yáng"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "草",
+            "pinyin": "cǎo"
+          },
+          {
+            "char": "地",
+            "pinyin": "dì"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "跑",
+            "pinyin": "pǎo"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "熊",
+            "pinyin": "xióng"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "旁",
+            "pinyin": "páng"
+          },
+          {
+            "char": "边",
+            "pinyin": "biān"
+          },
+          {
+            "char": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_af306e811bd65083"
+      },
+      {
+        "id": "intro3",
+        "text": "小鸟和小鱼也来了。",
+        "tokens": [
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "鸟",
+            "pinyin": "niǎo"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "鱼",
+            "pinyin": "yú"
+          },
+          {
+            "char": "也",
+            "pinyin": "yě"
+          },
+          {
+            "char": "来",
+            "pinyin": "lái"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_169201ba51107752"
+      },
+      {
+        "id": "intro4",
+        "text": "小马、小牛和小鸭一起唱歌。",
+        "tokens": [
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "马",
+            "pinyin": "mǎ"
+          },
+          {
+            "char": "、",
+            "pinyin": ""
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "牛",
+            "pinyin": "niú"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "鸭",
+            "pinyin": "yā"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "起",
+            "pinyin": "qǐ"
+          },
+          {
+            "char": "唱",
+            "pinyin": "chàng"
+          },
+          {
+            "char": "歌",
+            "pinyin": "gē"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_ceaa276f2fa761be"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "mao1",
+      "character": "猫",
+      "pinyin": "māo",
+      "word": "花猫",
+      "wordTokens": [
+        {
+          "char": "花",
+          "pinyin": "huā"
+        },
+        {
+          "char": "猫",
+          "pinyin": "māo"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "māo",
+        "máo",
+        "mào"
+      ],
+      "pinyinToCharOptions": [
+        "猫",
+        "狗",
+        "兔"
+      ],
+      "audioAssetId": "aud_f1b6733055b4e3e0"
+    },
+    {
+      "id": "gou3",
+      "character": "狗",
+      "pinyin": "gǒu",
+      "word": "小狗",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "狗",
+          "pinyin": "gǒu"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "gǒu",
+        "gōu",
+        "gòu"
+      ],
+      "pinyinToCharOptions": [
+        "狗",
+        "猫",
+        "兔"
+      ],
+      "audioAssetId": "aud_a948f3425adf98ba"
+    },
+    {
+      "id": "tu4",
+      "character": "兔",
+      "pinyin": "tù",
+      "word": "白兔",
+      "wordTokens": [
+        {
+          "char": "白",
+          "pinyin": "bái"
+        },
+        {
+          "char": "兔",
+          "pinyin": "tù"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "tù",
+        "tū",
+        "tú"
+      ],
+      "pinyinToCharOptions": [
+        "兔",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_7576bd4829b0b090"
+    },
+    {
+      "id": "yang2",
+      "character": "羊",
+      "pinyin": "yáng",
+      "word": "山羊",
+      "wordTokens": [
+        {
+          "char": "山",
+          "pinyin": "shān"
+        },
+        {
+          "char": "羊",
+          "pinyin": "yáng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "yáng",
+        "yāng",
+        "yǎng"
+      ],
+      "pinyinToCharOptions": [
+        "羊",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_70d51d0093210301"
+    },
+    {
+      "id": "niao3",
+      "character": "鸟",
+      "pinyin": "niǎo",
+      "word": "飞鸟",
+      "wordTokens": [
+        {
+          "char": "飞",
+          "pinyin": "fēi"
+        },
+        {
+          "char": "鸟",
+          "pinyin": "niǎo"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "niǎo",
+        "niāo",
+        "niào"
+      ],
+      "pinyinToCharOptions": [
+        "鸟",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_9fa0a878dac40225"
+    },
+    {
+      "id": "yu2",
+      "character": "鱼",
+      "pinyin": "yú",
+      "word": "金鱼",
+      "wordTokens": [
+        {
+          "char": "金",
+          "pinyin": "jīn"
+        },
+        {
+          "char": "鱼",
+          "pinyin": "yú"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "yú",
+        "yū",
+        "yǔ"
+      ],
+      "pinyinToCharOptions": [
+        "鱼",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_9d426a4fe5ce2195"
+    },
+    {
+      "id": "xiong2",
+      "character": "熊",
+      "pinyin": "xióng",
+      "word": "小熊",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "熊",
+          "pinyin": "xióng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "xióng",
+        "xiōng",
+        "xiǒng"
+      ],
+      "pinyinToCharOptions": [
+        "熊",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_8e840732cca40f82"
+    },
+    {
+      "id": "ma3",
+      "character": "马",
+      "pinyin": "mǎ",
+      "word": "小马",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "马",
+          "pinyin": "mǎ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "mǎ",
+        "mā",
+        "mà"
+      ],
+      "pinyinToCharOptions": [
+        "马",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_30ec1e3c0bd6ebd6"
+    },
+    {
+      "id": "niu2",
+      "character": "牛",
+      "pinyin": "niú",
+      "word": "水牛",
+      "wordTokens": [
+        {
+          "char": "水",
+          "pinyin": "shuǐ"
+        },
+        {
+          "char": "牛",
+          "pinyin": "niú"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "niú",
+        "niū",
+        "niǔ"
+      ],
+      "pinyinToCharOptions": [
+        "牛",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_98fc3625ed4a2beb"
+    },
+    {
+      "id": "ya1",
+      "character": "鸭",
+      "pinyin": "yā",
+      "word": "鸭子",
+      "wordTokens": [
+        {
+          "char": "鸭",
+          "pinyin": "yā"
+        },
+        {
+          "char": "子",
+          "pinyin": "zi"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动物",
+      "charToPinyinOptions": [
+        "yā",
+        "yá",
+        "yà"
+      ],
+      "pinyinToCharOptions": [
+        "鸭",
+        "猫",
+        "狗"
+      ],
+      "audioAssetId": "aud_78df36cc655f00aa"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "levelId": "9b8e3b38-2408-4901-9448-7a678c24d4ba",
+  "title": "第七关 · 上学啦",
+  "subtitle": "学习与表达 · 翘舌音 zh ch sh r",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "我有一本新书和一张白纸。我用铅笔在纸上写字，也画画。老师教我唱歌、读书，还教我数学。我有问题就问，老师笑着回答。",
+    "fullAudioAssetId": "aud_d421fdf4f77236b9",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "我有一本新书和一张白纸。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "本",
+            "pinyin": "běn"
+          },
+          {
+            "char": "新",
+            "pinyin": "xīn"
+          },
+          {
+            "char": "书",
+            "pinyin": "shū"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "张",
+            "pinyin": "zhāng"
+          },
+          {
+            "char": "白",
+            "pinyin": "bái"
+          },
+          {
+            "char": "纸",
+            "pinyin": "zhǐ"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_bc4535d1253950e1"
+      },
+      {
+        "id": "intro2",
+        "text": "我用铅笔在纸上写字，也画画。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "用",
+            "pinyin": "yòng"
+          },
+          {
+            "char": "铅",
+            "pinyin": "qiān"
+          },
+          {
+            "char": "笔",
+            "pinyin": "bǐ"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "纸",
+            "pinyin": "zhǐ"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "写",
+            "pinyin": "xiě"
+          },
+          {
+            "char": "字",
+            "pinyin": "zì"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "也",
+            "pinyin": "yě"
+          },
+          {
+            "char": "画",
+            "pinyin": "huà"
+          },
+          {
+            "char": "画",
+            "pinyin": "huà"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_9aca24a99e995338"
+      },
+      {
+        "id": "intro3",
+        "text": "老师教我唱歌、读书，还教我数学。",
+        "tokens": [
+          {
+            "char": "老",
+            "pinyin": "lǎo"
+          },
+          {
+            "char": "师",
+            "pinyin": "shī"
+          },
+          {
+            "char": "教",
+            "pinyin": "jiào"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "唱",
+            "pinyin": "chàng"
+          },
+          {
+            "char": "歌",
+            "pinyin": "gē"
+          },
+          {
+            "char": "、",
+            "pinyin": ""
+          },
+          {
+            "char": "读",
+            "pinyin": "dú"
+          },
+          {
+            "char": "书",
+            "pinyin": "shū"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "还",
+            "pinyin": "hái"
+          },
+          {
+            "char": "教",
+            "pinyin": "jiào"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "数",
+            "pinyin": "shù"
+          },
+          {
+            "char": "学",
+            "pinyin": "xué"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_79636743e206ff26"
+      },
+      {
+        "id": "intro4",
+        "text": "我有问题就问，老师笑着回答。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "问",
+            "pinyin": "wèn"
+          },
+          {
+            "char": "题",
+            "pinyin": "tí"
+          },
+          {
+            "char": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "char": "问",
+            "pinyin": "wèn"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "老",
+            "pinyin": "lǎo"
+          },
+          {
+            "char": "师",
+            "pinyin": "shī"
+          },
+          {
+            "char": "笑",
+            "pinyin": "xiào"
+          },
+          {
+            "char": "着",
+            "pinyin": "zhe"
+          },
+          {
+            "char": "回",
+            "pinyin": "huí"
+          },
+          {
+            "char": "答",
+            "pinyin": "dá"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_198c98b60ae2bfb1"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "shu1",
+      "character": "书",
+      "pinyin": "shū",
+      "word": "书本",
+      "wordTokens": [
+        {
+          "char": "书",
+          "pinyin": "shū"
+        },
+        {
+          "char": "本",
+          "pinyin": "běn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "shū",
+        "shú",
+        "shù"
+      ],
+      "pinyinToCharOptions": [
+        "书",
+        "纸",
+        "字"
+      ],
+      "audioAssetId": "aud_972ff70066038904"
+    },
+    {
+      "id": "zhi3",
+      "character": "纸",
+      "pinyin": "zhǐ",
+      "word": "白纸",
+      "wordTokens": [
+        {
+          "char": "白",
+          "pinyin": "bái"
+        },
+        {
+          "char": "纸",
+          "pinyin": "zhǐ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "zhǐ",
+        "zhī",
+        "zhì"
+      ],
+      "pinyinToCharOptions": [
+        "纸",
+        "书",
+        "字"
+      ],
+      "audioAssetId": "aud_4d09a4f948ee191b"
+    },
+    {
+      "id": "zi4",
+      "character": "字",
+      "pinyin": "zì",
+      "word": "汉字",
+      "wordTokens": [
+        {
+          "char": "汉",
+          "pinyin": "hàn"
+        },
+        {
+          "char": "字",
+          "pinyin": "zì"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "zì",
+        "zī",
+        "zí"
+      ],
+      "pinyinToCharOptions": [
+        "字",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_52bc5e5daaae71cd"
+    },
+    {
+      "id": "hua4",
+      "character": "画",
+      "pinyin": "huà",
+      "word": "画画",
+      "wordTokens": [
+        {
+          "char": "画",
+          "pinyin": "huà"
+        },
+        {
+          "char": "画",
+          "pinyin": "huà"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "huà",
+        "huā",
+        "huá"
+      ],
+      "pinyinToCharOptions": [
+        "画",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_b116ca4fa42c5ff3"
+    },
+    {
+      "id": "chang4",
+      "character": "唱",
+      "pinyin": "chàng",
+      "word": "唱歌",
+      "wordTokens": [
+        {
+          "char": "唱",
+          "pinyin": "chàng"
+        },
+        {
+          "char": "歌",
+          "pinyin": "gē"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "chàng",
+        "chāng",
+        "cháng"
+      ],
+      "pinyinToCharOptions": [
+        "唱",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_349fa0a0a755d290"
+    },
+    {
+      "id": "du2",
+      "character": "读",
+      "pinyin": "dú",
+      "word": "读书",
+      "wordTokens": [
+        {
+          "char": "读",
+          "pinyin": "dú"
+        },
+        {
+          "char": "书",
+          "pinyin": "shū"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "dú",
+        "dū",
+        "dǔ"
+      ],
+      "pinyinToCharOptions": [
+        "读",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_45eb8afe4d10a8bf"
+    },
+    {
+      "id": "xie3",
+      "character": "写",
+      "pinyin": "xiě",
+      "word": "写字",
+      "wordTokens": [
+        {
+          "char": "写",
+          "pinyin": "xiě"
+        },
+        {
+          "char": "字",
+          "pinyin": "zì"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "xiě",
+        "xiē",
+        "xiè"
+      ],
+      "pinyinToCharOptions": [
+        "写",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_d24b89cc43fc970f"
+    },
+    {
+      "id": "shu4",
+      "character": "数",
+      "pinyin": "shù",
+      "word": "数学",
+      "wordTokens": [
+        {
+          "char": "数",
+          "pinyin": "shù"
+        },
+        {
+          "char": "学",
+          "pinyin": "xué"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "学习",
+      "charToPinyinOptions": [
+        "shù",
+        "shū",
+        "shú"
+      ],
+      "pinyinToCharOptions": [
+        "数",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_328e73449897ebf0"
+    },
+    {
+      "id": "wen4",
+      "character": "问",
+      "pinyin": "wèn",
+      "word": "问好",
+      "wordTokens": [
+        {
+          "char": "问",
+          "pinyin": "wèn"
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "表达",
+      "charToPinyinOptions": [
+        "wèn",
+        "wēn",
+        "wén"
+      ],
+      "pinyinToCharOptions": [
+        "问",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_dc4d99fdeaa72198"
+    },
+    {
+      "id": "da2",
+      "character": "答",
+      "pinyin": "dá",
+      "word": "回答",
+      "wordTokens": [
+        {
+          "char": "回",
+          "pinyin": "huí"
+        },
+        {
+          "char": "答",
+          "pinyin": "dá"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "表达",
+      "charToPinyinOptions": [
+        "dá",
+        "dā",
+        "dǎ"
+      ],
+      "pinyinToCharOptions": [
+        "答",
+        "书",
+        "纸"
+      ],
+      "audioAssetId": "aud_8c55dee8ddc3f250"
+    }
+  ]
+}

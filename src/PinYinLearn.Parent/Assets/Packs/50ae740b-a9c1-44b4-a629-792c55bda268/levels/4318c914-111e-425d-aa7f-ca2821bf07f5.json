@@ -1,0 +1,496 @@
+{
+  "levelId": "4318c914-111e-425d-aa7f-ca2821bf07f5",
+  "title": "第八关 · 四季天气",
+  "subtitle": "时间与天气 · 平舌音 z c s 和整体认读",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "早上，天晴了。春天来了，夏天热，秋天凉，冬天冷。冬天会下雪。晚上，我看星星和月亮。",
+    "fullAudioAssetId": "aud_d454620f7911fbc8",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "早上，天晴了。",
+        "tokens": [
+          {
+            "char": "早",
+            "pinyin": "zǎo"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "晴",
+            "pinyin": "qíng"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_b7577e210cd6b70e"
+      },
+      {
+        "id": "intro2",
+        "text": "春天来了，夏天热，秋天凉，冬天冷。",
+        "tokens": [
+          {
+            "char": "春",
+            "pinyin": "chūn"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "来",
+            "pinyin": "lái"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "夏",
+            "pinyin": "xià"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "热",
+            "pinyin": "rè"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "秋",
+            "pinyin": "qiū"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "凉",
+            "pinyin": "liáng"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "冬",
+            "pinyin": "dōng"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "冷",
+            "pinyin": "lěng"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_2bd4f660ce039cd2"
+      },
+      {
+        "id": "intro3",
+        "text": "冬天会下雪。",
+        "tokens": [
+          {
+            "char": "冬",
+            "pinyin": "dōng"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "会",
+            "pinyin": "huì"
+          },
+          {
+            "char": "下",
+            "pinyin": "xià"
+          },
+          {
+            "char": "雪",
+            "pinyin": "xuě"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_0d9d1e0837d20e74"
+      },
+      {
+        "id": "intro4",
+        "text": "晚上，我看星星和月亮。",
+        "tokens": [
+          {
+            "char": "晚",
+            "pinyin": "wǎn"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "char": "星",
+            "pinyin": "xīng"
+          },
+          {
+            "char": "星",
+            "pinyin": "xing"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "月",
+            "pinyin": "yuè"
+          },
+          {
+            "char": "亮",
+            "pinyin": "liang"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_3027bcbebc8fd0a9"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "zao3",
+      "character": "早",
+      "pinyin": "zǎo",
+      "word": "早上",
+      "wordTokens": [
+        {
+          "char": "早",
+          "pinyin": "zǎo"
+        },
+        {
+          "char": "上",
+          "pinyin": "shang"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "时间",
+      "charToPinyinOptions": [
+        "zǎo",
+        "zāo",
+        "zào"
+      ],
+      "pinyinToCharOptions": [
+        "早",
+        "晚",
+        "春"
+      ],
+      "audioAssetId": "aud_e0a42de6082cc0dd"
+    },
+    {
+      "id": "wan3",
+      "character": "晚",
+      "pinyin": "wǎn",
+      "word": "晚上",
+      "wordTokens": [
+        {
+          "char": "晚",
+          "pinyin": "wǎn"
+        },
+        {
+          "char": "上",
+          "pinyin": "shang"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "时间",
+      "charToPinyinOptions": [
+        "wǎn",
+        "wān",
+        "wàn"
+      ],
+      "pinyinToCharOptions": [
+        "晚",
+        "早",
+        "春"
+      ],
+      "audioAssetId": "aud_49cfb00d53c7e381"
+    },
+    {
+      "id": "chun1",
+      "character": "春",
+      "pinyin": "chūn",
+      "word": "春天",
+      "wordTokens": [
+        {
+          "char": "春",
+          "pinyin": "chūn"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "季节",
+      "charToPinyinOptions": [
+        "chūn",
+        "chún",
+        "chùn"
+      ],
+      "pinyinToCharOptions": [
+        "春",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_27fe94d409a33e25"
+    },
+    {
+      "id": "xia4",
+      "character": "夏",
+      "pinyin": "xià",
+      "word": "夏天",
+      "wordTokens": [
+        {
+          "char": "夏",
+          "pinyin": "xià"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "季节",
+      "charToPinyinOptions": [
+        "xià",
+        "xiā",
+        "xiá"
+      ],
+      "pinyinToCharOptions": [
+        "夏",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_4c497bc572c51599"
+    },
+    {
+      "id": "qiu1",
+      "character": "秋",
+      "pinyin": "qiū",
+      "word": "秋天",
+      "wordTokens": [
+        {
+          "char": "秋",
+          "pinyin": "qiū"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "季节",
+      "charToPinyinOptions": [
+        "qiū",
+        "qiú",
+        "qiù"
+      ],
+      "pinyinToCharOptions": [
+        "秋",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_8bff9246b388c610"
+    },
+    {
+      "id": "dong1",
+      "character": "冬",
+      "pinyin": "dōng",
+      "word": "冬天",
+      "wordTokens": [
+        {
+          "char": "冬",
+          "pinyin": "dōng"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "季节",
+      "charToPinyinOptions": [
+        "dōng",
+        "dóng",
+        "dòng"
+      ],
+      "pinyinToCharOptions": [
+        "冬",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_3985c0dc13bab121"
+    },
+    {
+      "id": "leng3",
+      "character": "冷",
+      "pinyin": "lěng",
+      "word": "冷风",
+      "wordTokens": [
+        {
+          "char": "冷",
+          "pinyin": "lěng"
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "天气",
+      "charToPinyinOptions": [
+        "lěng",
+        "lēng",
+        "lèng"
+      ],
+      "pinyinToCharOptions": [
+        "冷",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_4994eb84d80fd2f7"
+    },
+    {
+      "id": "re4",
+      "character": "热",
+      "pinyin": "rè",
+      "word": "热水",
+      "wordTokens": [
+        {
+          "char": "热",
+          "pinyin": "rè"
+        },
+        {
+          "char": "水",
+          "pinyin": "shuǐ"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "天气",
+      "charToPinyinOptions": [
+        "rè",
+        "rē",
+        "ré"
+      ],
+      "pinyinToCharOptions": [
+        "热",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_5dc460684e865db8"
+    },
+    {
+      "id": "qing2",
+      "character": "晴",
+      "pinyin": "qíng",
+      "word": "晴天",
+      "wordTokens": [
+        {
+          "char": "晴",
+          "pinyin": "qíng"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "天气",
+      "charToPinyinOptions": [
+        "qíng",
+        "qīng",
+        "qǐng"
+      ],
+      "pinyinToCharOptions": [
+        "晴",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_7d1603f8a36b723c"
+    },
+    {
+      "id": "xue3",
+      "character": "雪",
+      "pinyin": "xuě",
+      "word": "雪花",
+      "wordTokens": [
+        {
+          "char": "雪",
+          "pinyin": "xuě"
+        },
+        {
+          "char": "花",
+          "pinyin": "huā"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "天气",
+      "charToPinyinOptions": [
+        "xuě",
+        "xuē",
+        "xuè"
+      ],
+      "pinyinToCharOptions": [
+        "雪",
+        "早",
+        "晚"
+      ],
+      "audioAssetId": "aud_0a7c0c437c42f744"
+    }
+  ]
+}

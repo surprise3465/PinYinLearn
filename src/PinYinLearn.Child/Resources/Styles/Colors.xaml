@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <Color x:Key="Cream">#F6F4EF</Color>
+    <Color x:Key="Paper">#FFFEFA</Color>
+    <Color x:Key="Ink">#20242A</Color>
+    <Color x:Key="Muted">#5C6663</Color>
+    <Color x:Key="Primary">#0F766E</Color>
+    <Color x:Key="PrimarySoft">#E6F4F1</Color>
+    <Color x:Key="Amber">#D97706</Color>
+    <Color x:Key="AmberSoft">#FEF3C7</Color>
+    <Color x:Key="Line">#E3DDD2</Color>
+    <Color x:Key="Success">#15803D</Color>
+    <Color x:Key="Danger">#B91C1C</Color>
+
+</ResourceDictionary>

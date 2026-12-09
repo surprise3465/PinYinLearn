@@ -1,0 +1,520 @@
+{
+  "levelId": "a4be6913-6245-4c42-8670-7fdaf4029af8",
+  "title": "第四关 · 香香的饭",
+  "subtitle": "食物与味道 · 前鼻韵母 an en in ün",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "妈妈煮了米饭，桌上还有青菜和肉。我吃了鸡蛋，又吃了香甜的瓜。桌上的水果真好吃。我们吃得真开心。",
+    "fullAudioAssetId": "aud_eebc6f87c7b011d8",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "妈妈煮了米饭，桌上还有青菜和肉。",
+        "tokens": [
+          {
+            "char": "妈",
+            "pinyin": "mā"
+          },
+          {
+            "char": "妈",
+            "pinyin": "ma"
+          },
+          {
+            "char": "煮",
+            "pinyin": "zhǔ"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "米",
+            "pinyin": "mǐ"
+          },
+          {
+            "char": "饭",
+            "pinyin": "fàn"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "桌",
+            "pinyin": "zhuō"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "还",
+            "pinyin": "hái"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "青",
+            "pinyin": "qīng"
+          },
+          {
+            "char": "菜",
+            "pinyin": "cài"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "肉",
+            "pinyin": "ròu"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_a1f4e5fbf1c8bc5c"
+      },
+      {
+        "id": "intro2",
+        "text": "我吃了鸡蛋，又吃了香甜的瓜。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "鸡",
+            "pinyin": "jī"
+          },
+          {
+            "char": "蛋",
+            "pinyin": "dàn"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "又",
+            "pinyin": "yòu"
+          },
+          {
+            "char": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "香",
+            "pinyin": "xiāng"
+          },
+          {
+            "char": "甜",
+            "pinyin": "tián"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "瓜",
+            "pinyin": "guā"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_6f5df31b70ca6c7e"
+      },
+      {
+        "id": "intro3",
+        "text": "桌上的水果真好吃。",
+        "tokens": [
+          {
+            "char": "桌",
+            "pinyin": "zhuō"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "水",
+            "pinyin": "shuǐ"
+          },
+          {
+            "char": "果",
+            "pinyin": "guǒ"
+          },
+          {
+            "char": "真",
+            "pinyin": "zhēn"
+          },
+          {
+            "char": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "char": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_4098e5afa1ea7309"
+      },
+      {
+        "id": "intro4",
+        "text": "我们吃得真开心。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "char": "得",
+            "pinyin": "de"
+          },
+          {
+            "char": "真",
+            "pinyin": "zhēn"
+          },
+          {
+            "char": "开",
+            "pinyin": "kāi"
+          },
+          {
+            "char": "心",
+            "pinyin": "xīn"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_77562e40ca13643e"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "mi3",
+      "character": "米",
+      "pinyin": "mǐ",
+      "word": "大米",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "米",
+          "pinyin": "mǐ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "mǐ",
+        "mī",
+        "mì"
+      ],
+      "pinyinToCharOptions": [
+        "米",
+        "饭",
+        "菜"
+      ],
+      "audioAssetId": "aud_2b0cfa5ab4a5e6dc"
+    },
+    {
+      "id": "fan4",
+      "character": "饭",
+      "pinyin": "fàn",
+      "word": "米饭",
+      "wordTokens": [
+        {
+          "char": "米",
+          "pinyin": "mǐ"
+        },
+        {
+          "char": "饭",
+          "pinyin": "fàn"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "fàn",
+        "fān",
+        "fán"
+      ],
+      "pinyinToCharOptions": [
+        "饭",
+        "米",
+        "菜"
+      ],
+      "audioAssetId": "aud_cd655ea55be6e40e"
+    },
+    {
+      "id": "cai4",
+      "character": "菜",
+      "pinyin": "cài",
+      "word": "青菜",
+      "wordTokens": [
+        {
+          "char": "青",
+          "pinyin": "qīng"
+        },
+        {
+          "char": "菜",
+          "pinyin": "cài"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "cài",
+        "cāi",
+        "cái"
+      ],
+      "pinyinToCharOptions": [
+        "菜",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_b208b471e48b951e"
+    },
+    {
+      "id": "rou4",
+      "character": "肉",
+      "pinyin": "ròu",
+      "word": "牛肉",
+      "wordTokens": [
+        {
+          "char": "牛",
+          "pinyin": "niú"
+        },
+        {
+          "char": "肉",
+          "pinyin": "ròu"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "ròu",
+        "rōu",
+        "róu"
+      ],
+      "pinyinToCharOptions": [
+        "肉",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_b756e613681891bc"
+    },
+    {
+      "id": "dan4",
+      "character": "蛋",
+      "pinyin": "dàn",
+      "word": "鸡蛋",
+      "wordTokens": [
+        {
+          "char": "鸡",
+          "pinyin": "jī"
+        },
+        {
+          "char": "蛋",
+          "pinyin": "dàn"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "dàn",
+        "dān",
+        "dán"
+      ],
+      "pinyinToCharOptions": [
+        "蛋",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_3ccfd3d79ff83d75"
+    },
+    {
+      "id": "guo3",
+      "character": "果",
+      "pinyin": "guǒ",
+      "word": "水果",
+      "wordTokens": [
+        {
+          "char": "水",
+          "pinyin": "shuǐ"
+        },
+        {
+          "char": "果",
+          "pinyin": "guǒ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "guǒ",
+        "guō",
+        "guò"
+      ],
+      "pinyinToCharOptions": [
+        "果",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_9e9fc1463486df40"
+    },
+    {
+      "id": "gua1",
+      "character": "瓜",
+      "pinyin": "guā",
+      "word": "西瓜",
+      "wordTokens": [
+        {
+          "char": "西",
+          "pinyin": "xī"
+        },
+        {
+          "char": "瓜",
+          "pinyin": "guā"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "食物",
+      "charToPinyinOptions": [
+        "guā",
+        "guá",
+        "guà"
+      ],
+      "pinyinToCharOptions": [
+        "瓜",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_3456d9737f695eff"
+    },
+    {
+      "id": "tian2",
+      "character": "甜",
+      "pinyin": "tián",
+      "word": "甜瓜",
+      "wordTokens": [
+        {
+          "char": "甜",
+          "pinyin": "tián"
+        },
+        {
+          "char": "瓜",
+          "pinyin": "guā"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "味道",
+      "charToPinyinOptions": [
+        "tián",
+        "tiān",
+        "tiǎn"
+      ],
+      "pinyinToCharOptions": [
+        "甜",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_06c4fc2b282dfb9e"
+    },
+    {
+      "id": "xiang1",
+      "character": "香",
+      "pinyin": "xiāng",
+      "word": "花香",
+      "wordTokens": [
+        {
+          "char": "花",
+          "pinyin": "huā"
+        },
+        {
+          "char": "香",
+          "pinyin": "xiāng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "味道",
+      "charToPinyinOptions": [
+        "xiāng",
+        "xiáng",
+        "xiàng"
+      ],
+      "pinyinToCharOptions": [
+        "香",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_d0b5bb2ed1c78bb7"
+    },
+    {
+      "id": "chi1",
+      "character": "吃",
+      "pinyin": "chī",
+      "word": "吃饭",
+      "wordTokens": [
+        {
+          "char": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "char": "饭",
+          "pinyin": "fàn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "chī",
+        "chí",
+        "chì"
+      ],
+      "pinyinToCharOptions": [
+        "吃",
+        "米",
+        "饭"
+      ],
+      "audioAssetId": "aud_3dbae063f01fef0c"
+    }
+  ]
+}

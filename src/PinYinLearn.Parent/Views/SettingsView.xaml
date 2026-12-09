@@ -1,0 +1,124 @@
+﻿<UserControl x:Class="PinYinLearn.Parent.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             FontFamily="Microsoft YaHei">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel MaxWidth="980" HorizontalAlignment="Left">
+            <materialDesign:Card UniformCornerRadius="18" Padding="20" Background="White">
+                <StackPanel>
+                    <TextBlock Text="本机素材服务" FontSize="21" FontWeight="Bold" />
+                    <TextBlock Text="家长端启动时会自动拉起服务；儿童端通过 ADB 隧道访问它。"
+                               FontSize="12" Foreground="#6B7280" Margin="0,3,0,18" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="服务地址" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="ServerUrlText" Grid.Column="1" Margin="0,0,0,10" />
+                        <TextBlock Text="运行状态" Grid.Row="1" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="ServerStatusText" Grid.Row="1" Grid.Column="1" Margin="0,0,0,10" />
+                        <TextBlock Text="默认素材包" Grid.Row="2" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="PackText" Grid.Row="2" Grid.Column="1" Margin="0,0,0,10" />
+                        <TextBlock Text="同步状态" Grid.Row="3" Foreground="#6B7280" />
+                        <TextBlock x:Name="SyncStatusText" Grid.Row="3" Grid.Column="1" TextWrapping="Wrap" />
+                    </Grid>
+                    <WrapPanel Margin="0,18,0,0">
+                        <Button Style="{StaticResource MaterialDesignRaisedButton}"
+                                Click="StartServer_Click"
+                                Height="44" Padding="18,0" Margin="0,0,10,8">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="Play" Width="20" Height="20" Margin="0,0,7,0" VerticalAlignment="Center" />
+                                <TextBlock Text="检测 / 启动服务" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="SyncUpdateButton"
+                                Style="{StaticResource MaterialDesignOutlinedButton}"
+                                Click="CheckPackUpdate_Click"
+                                Height="44" Padding="18,0" Margin="0,0,10,8">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="Refresh" Width="20" Height="20" Margin="0,0,7,0" VerticalAlignment="Center" />
+                                <TextBlock Text="检查素材更新" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                        <Button Style="{StaticResource MaterialDesignOutlinedButton}"
+                                Click="OpenStudio_Click"
+                                Height="44" Padding="18,0" Margin="0,0,0,8">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="OpenInNew" Width="20" Height="20" Margin="0,0,7,0" VerticalAlignment="Center" />
+                                <TextBlock Text="打开网页调试页" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                    </WrapPanel>
+                </StackPanel>
+            </materialDesign:Card>
+
+            <materialDesign:Card UniformCornerRadius="18" Padding="20" Background="White" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="AI 出题" FontSize="21" FontWeight="Bold" />
+                    <TextBlock Text="DeepSeek 只负责选字和写故事；拼音、音频由本机脚本生成。"
+                               FontSize="12" Foreground="#6B7280" Margin="0,3,0,18" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="配置状态" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="AiStatusText" Grid.Column="1" Margin="0,0,0,10" />
+                        <TextBlock Text="密钥位置" Grid.Row="1" Foreground="#6B7280" />
+                        <TextBlock x:Name="AiKeyText" Grid.Row="1" Grid.Column="1" Foreground="#6B7280" />
+                    </Grid>
+                </StackPanel>
+            </materialDesign:Card>
+
+            <materialDesign:Card UniformCornerRadius="18" Padding="20" Background="White" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="儿童平板" FontSize="21" FontWeight="Bold" />
+                    <TextBlock Text="通过 ADB 安装儿童端并打开 5088 隧道。"
+                               FontSize="12" Foreground="#6B7280" Margin="0,3,0,18" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="ADB" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="AdbText" Grid.Column="1" Margin="0,0,0,10" TextWrapping="Wrap" />
+                        <TextBlock Text="儿童端 APK" Grid.Row="1" Foreground="#6B7280" Margin="0,0,0,10" />
+                        <TextBlock x:Name="ApkText" Grid.Row="1" Grid.Column="1" Margin="0,0,0,10" TextWrapping="Wrap" />
+                        <TextBlock Text="学习记录" Grid.Row="2" Foreground="#6B7280" />
+                        <TextBlock Grid.Row="2" Grid.Column="1" Text="儿童端只上报汇总；平板本机 SQLite 是权威数据。" TextWrapping="Wrap" />
+                    </Grid>
+                </StackPanel>
+            </materialDesign:Card>
+
+            <materialDesign:Card UniformCornerRadius="18" Padding="20" Background="White" Margin="0,14,0,0">
+                <StackPanel Orientation="Horizontal">
+                    <Button Style="{StaticResource MaterialDesignOutlinedButton}"
+                            Click="Exit_Click"
+                            Height="44" Padding="18,0">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="Power" Width="20" Height="20" Margin="0,0,7,0" VerticalAlignment="Center" />
+                            <TextBlock Text="退出家长端" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </materialDesign:Card>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

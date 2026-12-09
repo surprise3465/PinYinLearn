@@ -1,0 +1,572 @@
+{
+  "levelId": "add14a51-3b75-405a-9c24-eeefd5bf5e41",
+  "title": "第五关 · 彩色的画",
+  "subtitle": "颜色与形状 · 后鼻韵母 ang eng ing ong",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "我画了大大圆圆的太阳，又画了方方的小窗。我把太阳涂成红色和黄色。天是蓝蓝的，草是绿绿的。白白的小羊和黑黑的小狗在画里跑。",
+    "fullAudioAssetId": "aud_c01421f33e94c1ab",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "我画了大大圆圆的太阳，又画了方方的小窗。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "画",
+            "pinyin": "huà"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "大",
+            "pinyin": "dà"
+          },
+          {
+            "char": "大",
+            "pinyin": "dà"
+          },
+          {
+            "char": "圆",
+            "pinyin": "yuán"
+          },
+          {
+            "char": "圆",
+            "pinyin": "yuán"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "太",
+            "pinyin": "tài"
+          },
+          {
+            "char": "阳",
+            "pinyin": "yáng"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "又",
+            "pinyin": "yòu"
+          },
+          {
+            "char": "画",
+            "pinyin": "huà"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "方",
+            "pinyin": "fāng"
+          },
+          {
+            "char": "方",
+            "pinyin": "fāng"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "窗",
+            "pinyin": "chuāng"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_e812d6977279c918"
+      },
+      {
+        "id": "intro2",
+        "text": "我把太阳涂成红色和黄色。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "把",
+            "pinyin": "bǎ"
+          },
+          {
+            "char": "太",
+            "pinyin": "tài"
+          },
+          {
+            "char": "阳",
+            "pinyin": "yáng"
+          },
+          {
+            "char": "涂",
+            "pinyin": "tú"
+          },
+          {
+            "char": "成",
+            "pinyin": "chéng"
+          },
+          {
+            "char": "红",
+            "pinyin": "hóng"
+          },
+          {
+            "char": "色",
+            "pinyin": "sè"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "黄",
+            "pinyin": "huáng"
+          },
+          {
+            "char": "色",
+            "pinyin": "sè"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_f2e9eab922ffeed9"
+      },
+      {
+        "id": "intro3",
+        "text": "天是蓝蓝的，草是绿绿的。",
+        "tokens": [
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "是",
+            "pinyin": "shì"
+          },
+          {
+            "char": "蓝",
+            "pinyin": "lán"
+          },
+          {
+            "char": "蓝",
+            "pinyin": "lán"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "草",
+            "pinyin": "cǎo"
+          },
+          {
+            "char": "是",
+            "pinyin": "shì"
+          },
+          {
+            "char": "绿",
+            "pinyin": "lǜ"
+          },
+          {
+            "char": "绿",
+            "pinyin": "lǜ"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_184e36db8e9cdcba"
+      },
+      {
+        "id": "intro4",
+        "text": "白白的小羊和黑黑的小狗在画里跑。",
+        "tokens": [
+          {
+            "char": "白",
+            "pinyin": "bái"
+          },
+          {
+            "char": "白",
+            "pinyin": "bái"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "羊",
+            "pinyin": "yáng"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "黑",
+            "pinyin": "hēi"
+          },
+          {
+            "char": "黑",
+            "pinyin": "hēi"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "狗",
+            "pinyin": "gǒu"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "画",
+            "pinyin": "huà"
+          },
+          {
+            "char": "里",
+            "pinyin": "lǐ"
+          },
+          {
+            "char": "跑",
+            "pinyin": "pǎo"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_5d46106786ad7d6d"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "hong2",
+      "character": "红",
+      "pinyin": "hóng",
+      "word": "红花",
+      "wordTokens": [
+        {
+          "char": "红",
+          "pinyin": "hóng"
+        },
+        {
+          "char": "花",
+          "pinyin": "huā"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "hóng",
+        "hōng",
+        "hǒng"
+      ],
+      "pinyinToCharOptions": [
+        "红",
+        "黄",
+        "蓝"
+      ],
+      "audioAssetId": "aud_5762e16237eab71b"
+    },
+    {
+      "id": "huang2",
+      "character": "黄",
+      "pinyin": "huáng",
+      "word": "黄牛",
+      "wordTokens": [
+        {
+          "char": "黄",
+          "pinyin": "huáng"
+        },
+        {
+          "char": "牛",
+          "pinyin": "niú"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "huáng",
+        "huāng",
+        "huǎng"
+      ],
+      "pinyinToCharOptions": [
+        "黄",
+        "红",
+        "蓝"
+      ],
+      "audioAssetId": "aud_5f407c4c653e0735"
+    },
+    {
+      "id": "lan2",
+      "character": "蓝",
+      "pinyin": "lán",
+      "word": "蓝天",
+      "wordTokens": [
+        {
+          "char": "蓝",
+          "pinyin": "lán"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "lán",
+        "lān",
+        "lǎn"
+      ],
+      "pinyinToCharOptions": [
+        "蓝",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_dfb11ff6df0cb34c"
+    },
+    {
+      "id": "lv4",
+      "character": "绿",
+      "pinyin": "lǜ",
+      "word": "绿草",
+      "wordTokens": [
+        {
+          "char": "绿",
+          "pinyin": "lǜ"
+        },
+        {
+          "char": "草",
+          "pinyin": "cǎo"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "lǜ",
+        "lǖ",
+        "lǘ"
+      ],
+      "pinyinToCharOptions": [
+        "绿",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_5b856a0f6086747f"
+    },
+    {
+      "id": "bai2",
+      "character": "白",
+      "pinyin": "bái",
+      "word": "白云",
+      "wordTokens": [
+        {
+          "char": "白",
+          "pinyin": "bái"
+        },
+        {
+          "char": "云",
+          "pinyin": "yún"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "bái",
+        "bāi",
+        "bǎi"
+      ],
+      "pinyinToCharOptions": [
+        "白",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_c605c7d17ab681ad"
+    },
+    {
+      "id": "hei1",
+      "character": "黑",
+      "pinyin": "hēi",
+      "word": "黑狗",
+      "wordTokens": [
+        {
+          "char": "黑",
+          "pinyin": "hēi"
+        },
+        {
+          "char": "狗",
+          "pinyin": "gǒu"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "颜色",
+      "charToPinyinOptions": [
+        "hēi",
+        "héi",
+        "hèi"
+      ],
+      "pinyinToCharOptions": [
+        "黑",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_15c0008aa145a45b"
+    },
+    {
+      "id": "da4",
+      "character": "大",
+      "pinyin": "dà",
+      "word": "大树",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "树",
+          "pinyin": "shù"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "大小",
+      "charToPinyinOptions": [
+        "dà",
+        "dā",
+        "dá"
+      ],
+      "pinyinToCharOptions": [
+        "大",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_13891e680b5d34be"
+    },
+    {
+      "id": "xiao3",
+      "character": "小",
+      "pinyin": "xiǎo",
+      "word": "小鸟",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "鸟",
+          "pinyin": "niǎo"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "大小",
+      "charToPinyinOptions": [
+        "xiǎo",
+        "xiāo",
+        "xiào"
+      ],
+      "pinyinToCharOptions": [
+        "小",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_efe611a6ba8bd6c9"
+    },
+    {
+      "id": "yuan2",
+      "character": "圆",
+      "pinyin": "yuán",
+      "word": "圆圆",
+      "wordTokens": [
+        {
+          "char": "圆",
+          "pinyin": "yuán"
+        },
+        {
+          "char": "圆",
+          "pinyin": "yuán"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "形状",
+      "charToPinyinOptions": [
+        "yuán",
+        "yuān",
+        "yuǎn"
+      ],
+      "pinyinToCharOptions": [
+        "圆",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_f7b7af93c3527b65"
+    },
+    {
+      "id": "fang1",
+      "character": "方",
+      "pinyin": "fāng",
+      "word": "方方",
+      "wordTokens": [
+        {
+          "char": "方",
+          "pinyin": "fāng"
+        },
+        {
+          "char": "方",
+          "pinyin": "fāng"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "形状",
+      "charToPinyinOptions": [
+        "fāng",
+        "fáng",
+        "fàng"
+      ],
+      "pinyinToCharOptions": [
+        "方",
+        "红",
+        "黄"
+      ],
+      "audioAssetId": "aud_a35085ba8baf4d65"
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "levelId": "5ce85d0d-8313-48a4-b981-91bbf0972d67",
+  "title": "第六关 · 动一动",
+  "subtitle": "动作与感受 · 三拼音节和轻声",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "早上，我跑一跑，跳一跳。我走一走，看见小鸟在唱歌。我听见小狗在叫，我说早上好。我笑一笑，不哭了。晚上，我玩了玩具就睡了。",
+    "fullAudioAssetId": "aud_4c15e74fd0c3222e",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "早上，我跑一跑，跳一跳。",
+        "tokens": [
+          {
+            "char": "早",
+            "pinyin": "zǎo"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "跑",
+            "pinyin": "pǎo"
+          },
+          {
+            "char": "一",
+            "pinyin": "yi"
+          },
+          {
+            "char": "跑",
+            "pinyin": "pǎo"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "跳",
+            "pinyin": "tiào"
+          },
+          {
+            "char": "一",
+            "pinyin": "yi"
+          },
+          {
+            "char": "跳",
+            "pinyin": "tiào"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_6cc3c4e8b4e3657c"
+      },
+      {
+        "id": "intro2",
+        "text": "我走一走，看见小鸟在唱歌。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "char": "一",
+            "pinyin": "yi"
+          },
+          {
+            "char": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "char": "见",
+            "pinyin": "jiàn"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "鸟",
+            "pinyin": "niǎo"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "唱",
+            "pinyin": "chàng"
+          },
+          {
+            "char": "歌",
+            "pinyin": "gē"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_9383cbde1880379a"
+      },
+      {
+        "id": "intro3",
+        "text": "我听见小狗在叫，我说早上好。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "听",
+            "pinyin": "tīng"
+          },
+          {
+            "char": "见",
+            "pinyin": "jiàn"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "狗",
+            "pinyin": "gǒu"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "叫",
+            "pinyin": "jiào"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "char": "早",
+            "pinyin": "zǎo"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_32a4a607696651eb"
+      },
+      {
+        "id": "intro4",
+        "text": "我笑一笑，不哭了。晚上，我玩了玩具就睡了。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "笑",
+            "pinyin": "xiào"
+          },
+          {
+            "char": "一",
+            "pinyin": "yi"
+          },
+          {
+            "char": "笑",
+            "pinyin": "xiào"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "不",
+            "pinyin": "bù"
+          },
+          {
+            "char": "哭",
+            "pinyin": "kū"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          },
+          {
+            "char": "晚",
+            "pinyin": "wǎn"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "玩",
+            "pinyin": "wán"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "玩",
+            "pinyin": "wán"
+          },
+          {
+            "char": "具",
+            "pinyin": "jù"
+          },
+          {
+            "char": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "char": "睡",
+            "pinyin": "shuì"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_da67361a95f047e5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "pao3",
+      "character": "跑",
+      "pinyin": "pǎo",
+      "word": "跑步",
+      "wordTokens": [
+        {
+          "char": "跑",
+          "pinyin": "pǎo"
+        },
+        {
+          "char": "步",
+          "pinyin": "bù"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "pǎo",
+        "pāo",
+        "pào"
+      ],
+      "pinyinToCharOptions": [
+        "跑",
+        "跳",
+        "走"
+      ],
+      "audioAssetId": "aud_3591f985aac2a369"
+    },
+    {
+      "id": "tiao4",
+      "character": "跳",
+      "pinyin": "tiào",
+      "word": "跳绳",
+      "wordTokens": [
+        {
+          "char": "跳",
+          "pinyin": "tiào"
+        },
+        {
+          "char": "绳",
+          "pinyin": "shéng"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "tiào",
+        "tiāo",
+        "tiáo"
+      ],
+      "pinyinToCharOptions": [
+        "跳",
+        "跑",
+        "走"
+      ],
+      "audioAssetId": "aud_0c54109a4331ff42"
+    },
+    {
+      "id": "zou3",
+      "character": "走",
+      "pinyin": "zǒu",
+      "word": "走路",
+      "wordTokens": [
+        {
+          "char": "走",
+          "pinyin": "zǒu"
+        },
+        {
+          "char": "路",
+          "pinyin": "lù"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "zǒu",
+        "zōu",
+        "zòu"
+      ],
+      "pinyinToCharOptions": [
+        "走",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_554c2ff21fb0ad29"
+    },
+    {
+      "id": "kan4",
+      "character": "看",
+      "pinyin": "kàn",
+      "word": "看书",
+      "wordTokens": [
+        {
+          "char": "看",
+          "pinyin": "kàn"
+        },
+        {
+          "char": "书",
+          "pinyin": "shū"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "kàn",
+        "kān",
+        "kán"
+      ],
+      "pinyinToCharOptions": [
+        "看",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_e1261d4ee1d95156"
+    },
+    {
+      "id": "ting1",
+      "character": "听",
+      "pinyin": "tīng",
+      "word": "听话",
+      "wordTokens": [
+        {
+          "char": "听",
+          "pinyin": "tīng"
+        },
+        {
+          "char": "话",
+          "pinyin": "huà"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "tīng",
+        "tíng",
+        "tìng"
+      ],
+      "pinyinToCharOptions": [
+        "听",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_ce5738ebe883ad05"
+    },
+    {
+      "id": "shuo1",
+      "character": "说",
+      "pinyin": "shuō",
+      "word": "说话",
+      "wordTokens": [
+        {
+          "char": "说",
+          "pinyin": "shuō"
+        },
+        {
+          "char": "话",
+          "pinyin": "huà"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "shuō",
+        "shuó",
+        "shuò"
+      ],
+      "pinyinToCharOptions": [
+        "说",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_58a60c293b970a08"
+    },
+    {
+      "id": "xiao4",
+      "character": "笑",
+      "pinyin": "xiào",
+      "word": "笑脸",
+      "wordTokens": [
+        {
+          "char": "笑",
+          "pinyin": "xiào"
+        },
+        {
+          "char": "脸",
+          "pinyin": "liǎn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "感受",
+      "charToPinyinOptions": [
+        "xiào",
+        "xiāo",
+        "xiáo"
+      ],
+      "pinyinToCharOptions": [
+        "笑",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_4d01e4438680f463"
+    },
+    {
+      "id": "ku1",
+      "character": "哭",
+      "pinyin": "kū",
+      "word": "哭声",
+      "wordTokens": [
+        {
+          "char": "哭",
+          "pinyin": "kū"
+        },
+        {
+          "char": "声",
+          "pinyin": "shēng"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "感受",
+      "charToPinyinOptions": [
+        "kū",
+        "kú",
+        "kù"
+      ],
+      "pinyinToCharOptions": [
+        "哭",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_8d16ebe18675ba03"
+    },
+    {
+      "id": "wan2",
+      "character": "玩",
+      "pinyin": "wán",
+      "word": "玩具",
+      "wordTokens": [
+        {
+          "char": "玩",
+          "pinyin": "wán"
+        },
+        {
+          "char": "具",
+          "pinyin": "jù"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "wán",
+        "wān",
+        "wǎn"
+      ],
+      "pinyinToCharOptions": [
+        "玩",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_8e8d185817406a83"
+    },
+    {
+      "id": "shui4",
+      "character": "睡",
+      "pinyin": "shuì",
+      "word": "睡觉",
+      "wordTokens": [
+        {
+          "char": "睡",
+          "pinyin": "shuì"
+        },
+        {
+          "char": "觉",
+          "pinyin": "jiào"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "shuì",
+        "shuī",
+        "shuí"
+      ],
+      "pinyinToCharOptions": [
+        "睡",
+        "跑",
+        "跳"
+      ],
+      "audioAssetId": "aud_c41d1add79105173"
+    }
+  ]
+}

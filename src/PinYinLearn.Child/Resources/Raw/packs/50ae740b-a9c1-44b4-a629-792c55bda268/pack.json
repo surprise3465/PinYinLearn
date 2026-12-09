@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 1,
+  "packId": "50ae740b-a9c1-44b4-a629-792c55bda268",
+  "name": "拼音小故事",
+  "description": "第一阶段 · 10 个连贯小故事 · 100 个常用字词",
+  "version": 3,
+  "createdAt": "2026-12-07T21:18:49+08:00",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-10%",
+  "levels": [
+    {
+      "levelId": "3db5a538-101f-4f70-b97d-a0a8ce659520",
+      "title": "第一关 · 我的家",
+      "subtitle": "家人与问候 · 单韵母和四个声调",
+      "order": 1,
+      "cardCount": 10
+    },
+    {
+      "levelId": "13e160dc-5a1a-40c8-aa27-677c3eb6ca15",
+      "title": "第二关 · 动物朋友",
+      "subtitle": "动物朋友 · 常见声母 b p m f d t n l",
+      "order": 2,
+      "cardCount": 10
+    },
+    {
+      "levelId": "dd453548-c309-4292-bb67-c190d19b6ab1",
+      "title": "第三关 · 大自然",
+      "subtitle": "自然景物 · 复韵母 ai ei ao ou",
+      "order": 3,
+      "cardCount": 10
+    },
+    {
+      "levelId": "a4be6913-6245-4c42-8670-7fdaf4029af8",
+      "title": "第四关 · 香香的饭",
+      "subtitle": "食物与味道 · 前鼻韵母 an en in ün",
+      "order": 4,
+      "cardCount": 10
+    },
+    {
+      "levelId": "add14a51-3b75-405a-9c24-eeefd5bf5e41",
+      "title": "第五关 · 彩色的画",
+      "subtitle": "颜色与形状 · 后鼻韵母 ang eng ing ong",
+      "order": 5,
+      "cardCount": 10
+    },
+    {
+      "levelId": "5ce85d0d-8313-48a4-b981-91bbf0972d67",
+      "title": "第六关 · 动一动",
+      "subtitle": "动作与感受 · 三拼音节和轻声",
+      "order": 6,
+      "cardCount": 10
+    },
+    {
+      "levelId": "9b8e3b38-2408-4901-9448-7a678c24d4ba",
+      "title": "第七关 · 上学啦",
+      "subtitle": "学习与表达 · 翘舌音 zh ch sh r",
+      "order": 7,
+      "cardCount": 10
+    },
+    {
+      "levelId": "4318c914-111e-425d-aa7f-ca2821bf07f5",
+      "title": "第八关 · 四季天气",
+      "subtitle": "时间与天气 · 平舌音 z c s 和整体认读",
+      "order": 8,
+      "cardCount": 10
+    },
+    {
+      "levelId": "fd2e45ee-a8b6-403a-92c6-5bd04f5cd104",
+      "title": "第九关 · 出门去",
+      "subtitle": "交通与方向 · 复韵母与鼻韵母综合",
+      "order": 9,
+      "cardCount": 10
+    },
+    {
+      "levelId": "9dbea630-7632-4c50-af97-bea7c76eb64e",
+      "title": "第十关 · 星星心愿",
+      "subtitle": "愿望与感谢 · 综合复习",
+      "order": 10,
+      "cardCount": 10
+    }
+  ],
+  "assets": {
+    "aud_0426cadec67cb6ae": {
+      "kind": "audio",
+      "text": "我们开得慢慢的，后面的车开得快。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_0426cadec67cb6ae.wav",
+      "sha256": "1f263dc8c23365003578a7d7823467e2c8bd6f6fbc983ebd8ffc60e1cdc12921",
+      "bytes": 336650
+    },
+    "aud_06c4fc2b282dfb9e": {
+      "kind": "audio",
+      "text": "甜瓜",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_06c4fc2b282dfb9e.wav",
+      "sha256": "88531d770d7e4cd532cc1294f7778881728e450d6f05b792cfae49ae17201229",
+      "bytes": 127086
+    },
+    "aud_0a7c0c437c42f744": {
+      "kind": "audio",
+      "text": "雪花",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_0a7c0c437c42f744.wav",
+      "sha256": "f17d1637cd0ba10e969e31f1130e83df5184b5eb2817b8acd4567e3ddae90c5c",
+      "bytes": 129204
+    },
+    "aud_0c54109a4331ff42": {
+      "kind": "audio",
+      "text": "跳绳",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_0c54109a4331ff42.wav",
+      "sha256": "04abbc5b323f868bb12fe00013e25f75da8c22724887be8b4ea45f89244f1574",
+      "bytes": 131320
+    },
+    "aud_0d9d1e0837d20e74": {
+      "kind": "audio",
+      "text": "冬天会下雪。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_0d9d1e0837d20e74.wav",
+      "sha256": "933defb80f3d4fb3ee413793b4c5cf47c5f7c7cc7f3c39de76515ab63e7543b5",
+      "bytes": 184240
+    },
+    "aud_119153420d55f0cd": {
+      "kind": "audio",
+      "text": "谢谢",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_119153420d55f0cd.wav",
+      "sha256": "56a4a71587bd017ffb1a818a0ac87a04f1729a40304c67149e54557a2b2826f5",
+      "bytes": 124970
+    },
+    "aud_13891e680b5d34be": {
+      "kind": "audio",
+      "text": "大树",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_13891e680b5d34be.wav",
+      "sha256": "6f1e6a560ba383b42e698bc5df6371570cf8f2c91d1ea5f8bedf71a86090990b",
+      "bytes": 127086
+    },
+    "aud_15c0008aa145a45b": {
+      "kind": "audio",
+      "text": "黑狗",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_15c0008aa145a45b.wav",
+      "sha256": "f508f8c1e6fcf6c941830fab0089081c306c939c9394e59ae3c49ba6d0e6d5e7",
+      "bytes": 124970
+    },
+    "aud_169201ba51107752": {
+      "kind": "audio",
+      "text": "小鸟和小鱼也来了。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_169201ba51107752.wav",
+      "sha256": "64e6a7e5dffae3a6dd233dab03babcbeda9c6ca318e4b4bc0df23bcdedc97c1b",
+      "bytes": 226576
+    },
+    "aud_184e36db8e9cdcba": {
+      "kind": "audio",
+      "text": "天是蓝蓝的，草是绿绿的。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_184e36db8e9cdcba.wav",
+      "sha256": "519a409bc83c04aca94f97097a068c7a3cf31790cd4281da9574dd18d5dae9ed",
+      "bytes": 292198
+    },
+    "aud_198c98b60ae2bfb1": {
+      "kind": "audio",
+      "text": "我有问题就问，老师笑着回答。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_198c98b60ae2bfb1.wav",
+      "sha256": "c56043caf99c561d05be0b8844284b25085ac4828c3d30aa2c060f2870dc0657",
+      "bytes": 313366
+    },
+    "aud_27aa5c8355bd7ea0": {
+      "kind": "audio",
+      "text": "快车",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_27aa5c8355bd7ea0.wav",
+      "sha256": "ad19208f57230fcb97e86f9c23862a3b899d94df8c19b55c6cf9a5f9eae4bf68",
+      "bytes": 127086
+    },
+    "aud_27fe94d409a33e25": {
+      "kind": "audio",
+      "text": "春天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_27fe94d409a33e25.wav",
+      "sha256": "11d5b6104052583d3ac7a38060ecd03a1280025db9c76e265b943c0abe6addb1",
+      "bytes": 127086
+    },
+    "aud_2b0cfa5ab4a5e6dc": {
+      "kind": "audio",
+      "text": "大米",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_2b0cfa5ab4a5e6dc.wav",
+      "sha256": "66e27273457348b8c63604c9dd78ab6808ddd46b2a4efae13762b68250376a9e",
+      "bytes": 124970
+    },
+    "aud_2b8e74363469c6bd": {
+      "kind": "audio",
+      "text": "后面",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_2b8e74363469c6bd.wav",
+      "sha256": "6ef81bf9c42021affeb10c50d73e6ed0c0fda28b1a47c84baa034083e557a3ef",
+      "bytes": 120736
+    },
+    "aud_2bd4f660ce039cd2": {
+      "kind": "audio",
+      "text": "春天来了，夏天热，秋天凉，冬天冷。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_2bd4f660ce039cd2.wav",
+      "sha256": "bead0763e843ae42034df11024dc4b5777bfb5f39faa77e48955d3ebb438cced",
+      "bytes": 421322
+    },
+    "aud_2cf0ec5b7c7de9e5": {
+      "kind": "audio",
+      "text": "路上的灯亮了，前面就是车站。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_2cf0ec5b7c7de9e5.wav",
+      "sha256": "4a09920487edec83058f72c5016e68f73a08d29ba53cec6802e0378939c3246b",
+      "bytes": 319716
+    },
+    "aud_2edc08c2f6861e21": {
+      "kind": "audio",
+      "text": "下雨",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_2edc08c2f6861e21.wav",
+      "sha256": "3980e5dd185588a8c9a6d385855981b0c24e72e4b3ea2274d68dd0f196bf68ce",
+      "bytes": 127086
+    },
+    "aud_3027bcbebc8fd0a9": {
+      "kind": "audio",
+      "text": "晚上，我看星星和月亮。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3027bcbebc8fd0a9.wav",
+      "sha256": "ac4552d070a840b1440bb222a32a7bf8becec6033f9e7316ce9931e491899ddc",
+      "bytes": 275262
+    },
+    "aud_30ec1e3c0bd6ebd6": {
+      "kind": "audio",
+      "text": "小马",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_30ec1e3c0bd6ebd6.wav",
+      "sha256": "4303b2227c2ab4b867a6fe21291f2d5b6b5a8e47d9330cc916dfd3712a6f7f7b",
+      "bytes": 127086
+    },
+    "aud_328e73449897ebf0": {
+      "kind": "audio",
+      "text": "数学",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_328e73449897ebf0.wav",
+      "sha256": "8b4c38d7ff55405d4726a96e9f6fab377f955b9f4ef3f5c86e8c4bfb7109aabb",
+      "bytes": 133438
+    },
+    "aud_32a4a607696651eb": {
+      "kind": "audio",
+      "text": "我听见小狗在叫，我说早上好。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_32a4a607696651eb.wav",
+      "sha256": "a2f2f7a35356a98fc8f21f4e3cbd20cdb2275532fc8947f894ee0bc4b911a7c2",
+      "bytes": 328182
+    },
+    "aud_3456d9737f695eff": {
+      "kind": "audio",
+      "text": "西瓜",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3456d9737f695eff.wav",
+      "sha256": "034bea863f02a3c63578e8d6b3116b249992ae2c9fe900b5ec4d894f58208d04",
+      "bytes": 124970
+    },
+    "aud_349fa0a0a755d290": {
+      "kind": "audio",
+      "text": "唱歌",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_349fa0a0a755d290.wav",
+      "sha256": "1a3b8e8892314f13dbc3008ba08ab86330eb08468909e6a88492d1072d63b56e",
+      "bytes": 127086
+    },
+    "aud_3591f985aac2a369": {
+      "kind": "audio",
+      "text": "跑步",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3591f985aac2a369.wav",
+      "sha256": "6370ac3899c4dd392e8cbb0778b7e5febb293b6f1a2b6002f58525f6b97f80cc",
+      "bytes": 120736
+    },
+    "aud_36f672a024213b8f": {
+      "kind": "audio",
+      "text": "星星",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_36f672a024213b8f.wav",
+      "sha256": "eb56807c5ceaa7b2057f191390db4ec14deb0629e9a1415daa391d8163ae0840",
+      "bytes": 124970
+    },
+    "aud_381505e33fcfe715": {
+      "kind": "audio",
+      "text": "爸爸开车，带我上街。我们经过一座桥，桥下有一条船。路上的灯亮了，前面就是车站。我们开得慢慢的，后面的车开得快。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_381505e33fcfe715.wav",
+      "sha256": "a765ef24248e75dbd28ee8a407c34d48a431e317e155f252ef968c811832df8b",
+      "bytes": 1193954
+    },
+    "aud_3985c0dc13bab121": {
+      "kind": "audio",
+      "text": "冬天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3985c0dc13bab121.wav",
+      "sha256": "a40d0cf456763733e3f7bdfd0d703704b89bab0d9664c4a4f2e4ede049717b24",
+      "bytes": 124970
+    },
+    "aud_3a8155cf0b807b7c": {
+      "kind": "audio",
+      "text": "河水",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3a8155cf0b807b7c.wav",
+      "sha256": "9a0be0b77a3a952eae69d3826386e55ba0917812174dc8526cc2da40a7776062",
+      "bytes": 131320
+    },
+    "aud_3ccfd3d79ff83d75": {
+      "kind": "audio",
+      "text": "鸡蛋",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3ccfd3d79ff83d75.wav",
+      "sha256": "92a36a76767e959632e51650c5f3af00ff65159ac85a9555ed58fea838196c79",
+      "bytes": 120736
+    },
+    "aud_3dbae063f01fef0c": {
+      "kind": "audio",
+      "text": "吃饭",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_3dbae063f01fef0c.wav",
+      "sha256": "c31b2b9f300f1933e2350a23984affe46cab794073efa68b38e9b26b4e89fa48",
+      "bytes": 122854
+    },
+    "aud_4098e5afa1ea7309": {
+      "kind": "audio",
+      "text": "桌上的水果真好吃。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4098e5afa1ea7309.wav",
+      "sha256": "8deec7b62b38ee285536ad6410079cf80542abea604a4dab019ae2f5ca7a731d",
+      "bytes": 230810
+    },
+    "aud_414a72f0dadc2d80": {
+      "kind": "audio",
+      "text": "你好",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_414a72f0dadc2d80.wav",
+      "sha256": "0fb77108731e8545ac452b6843cb75cc125e177a9288ba0680313f61985c0f95",
+      "bytes": 116502
+    },
+    "aud_41815b420a6fe055": {
+      "kind": "audio",
+      "text": "友好",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_41815b420a6fe055.wav",
+      "sha256": "33c95facf30712375cee55e2a372e660a0091171de044af505cd40f34abe6a46",
+      "bytes": 122854
+    },
+    "aud_45eb8afe4d10a8bf": {
+      "kind": "audio",
+      "text": "读书",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_45eb8afe4d10a8bf.wav",
+      "sha256": "b299e4d8116005c5deee14a3a5a74525d1d8b673c2975628e8bf8f39a0e08db1",
+      "bytes": 124970
+    },
+    "aud_46ea015b4568a5b1": {
+      "kind": "audio",
+      "text": "慢慢",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_46ea015b4568a5b1.wav",
+      "sha256": "7f43136ecbb84150548de31eb794a77b968f7c8251745c56a5e2db8fd7599561",
+      "bytes": 118620
+    },
+    "aud_48a30b2ca149c91b": {
+      "kind": "audio",
+      "text": "青草",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_48a30b2ca149c91b.wav",
+      "sha256": "dc09fab08f04c0a2e5a7c6bf4bf5b0ec70c78c58b4d4f60db4aef33c3bd656a7",
+      "bytes": 127086
+    },
+    "aud_4994eb84d80fd2f7": {
+      "kind": "audio",
+      "text": "冷风",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4994eb84d80fd2f7.wav",
+      "sha256": "7baff50973f088354fea5a4455563387fd6fc1805e5b9c6e52a413f6201269df",
+      "bytes": 124970
+    },
+    "aud_49cfb00d53c7e381": {
+      "kind": "audio",
+      "text": "晚上",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_49cfb00d53c7e381.wav",
+      "sha256": "0f020823642b7a1e684fc2b4a930877107c0163bd61263a805b88573666c14af",
+      "bytes": 120736
+    },
+    "aud_4c15e74fd0c3222e": {
+      "kind": "audio",
+      "text": "早上，我跑一跑，跳一跳。我走一走，看见小鸟在唱歌。我听见小狗在叫，我说早上好。我笑一笑，不哭了。晚上，我玩了玩具就睡了。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4c15e74fd0c3222e.wav",
+      "sha256": "d7c705bfae4b86356680b97d584a0f36760507c0e85279efeb753e3ee0d2692b",
+      "bytes": 1378116
+    },
+    "aud_4c497bc572c51599": {
+      "kind": "audio",
+      "text": "夏天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4c497bc572c51599.wav",
+      "sha256": "e0a395e0a751c529f6992ac6ecb271259341380dbb0bbdda5f62f5a2eab47149",
+      "bytes": 131320
+    },
+    "aud_4d01e4438680f463": {
+      "kind": "audio",
+      "text": "笑脸",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4d01e4438680f463.wav",
+      "sha256": "7af67185f9634ae2a6ab68c39e07dc1e1d5ec98e111c407b3e4587d123bbb6ac",
+      "bytes": 131320
+    },
+    "aud_4d09a4f948ee191b": {
+      "kind": "audio",
+      "text": "白纸",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4d09a4f948ee191b.wav",
+      "sha256": "a2798748a7f00c7eb2599db4d248884e6c4dd0f86ff35757bbafb84ef5f94697",
+      "bytes": 129204
+    },
+    "aud_4d418100639bda97": {
+      "kind": "audio",
+      "text": "小手",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_4d418100639bda97.wav",
+      "sha256": "5d6b2bbd4a2ec6adf63ca812844d92719279336c285c47e8e6c5b1cbfc24a22a",
+      "bytes": 131320
+    },
+    "aud_5127835fffb924e3": {
+      "kind": "audio",
+      "text": "爸爸开车，带我上街。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5127835fffb924e3.wav",
+      "sha256": "f1100068ebc8215025d2bcc7ae98b386cb45bed2c195275b94ac313d32f00caf",
+      "bytes": 251978
+    },
+    "aud_528998b98436567b": {
+      "kind": "audio",
+      "text": "礼物",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_528998b98436567b.wav",
+      "sha256": "68783e6519cfb0b9c7118fbd055cac989a57e056dcc3892626ab19b580e161bc",
+      "bytes": 118620
+    },
+    "aud_52bc5e5daaae71cd": {
+      "kind": "audio",
+      "text": "汉字",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_52bc5e5daaae71cd.wav",
+      "sha256": "fac28d6a6bdd08ee15ca4adedc65180f29f6265c5ab0cb7f38b59186119b5fa4",
+      "bytes": 124970
+    },
+    "aud_554c2ff21fb0ad29": {
+      "kind": "audio",
+      "text": "走路",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_554c2ff21fb0ad29.wav",
+      "sha256": "3c1f1968aa120b71b4512df3d0612316d1447e57ffe5c8c946c47fbb22f4cc63",
+      "bytes": 118620
+    },
+    "aud_570b509fc577579e": {
+      "kind": "audio",
+      "text": "高山",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_570b509fc577579e.wav",
+      "sha256": "a38527261f99ff2681965d1092f1c026077e4159f3f7d12fb2760cc056208600",
+      "bytes": 124970
+    },
+    "aud_5762e16237eab71b": {
+      "kind": "audio",
+      "text": "红花",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5762e16237eab71b.wav",
+      "sha256": "e6f5e9290d615554cf7d856b7c7df358078dcba3e8e6cda4d42d66858d2a6a96",
+      "bytes": 124970
+    },
+    "aud_58a60c293b970a08": {
+      "kind": "audio",
+      "text": "说话",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_58a60c293b970a08.wav",
+      "sha256": "028227f5418156651194c08c82de5b6452c52f300525ed6ac8f11ae76cf747de",
+      "bytes": 127086
+    },
+    "aud_5a12dc9bf5334471": {
+      "kind": "audio",
+      "text": "我们抬头看天。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5a12dc9bf5334471.wav",
+      "sha256": "91149285a3ede4ca8adc7354766273015de18934960ac15f9ba40ba094b0083f",
+      "bytes": 186358
+    },
+    "aud_5aed0479b791788c": {
+      "kind": "audio",
+      "text": "我们经过一座桥，桥下有一条船。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5aed0479b791788c.wav",
+      "sha256": "0fb3d1b949b31addd28c6e7cf618209d339eb8dd661460ec0dd0e7c62fe4f8dd",
+      "bytes": 315482
+    },
+    "aud_5b856a0f6086747f": {
+      "kind": "audio",
+      "text": "绿草",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5b856a0f6086747f.wav",
+      "sha256": "e858e806603be4f71536ece143f37876817d32c3186c877fcbeb4089f1f4dcc5",
+      "bytes": 124970
+    },
+    "aud_5d46106786ad7d6d": {
+      "kind": "audio",
+      "text": "白白的小羊和黑黑的小狗在画里跑。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5d46106786ad7d6d.wav",
+      "sha256": "b08fa682c328aa41ec53c85daa47e5db508dc7c2a45672ea769f7931a79ee72c",
+      "bytes": 370518
+    },
+    "aud_5dc460684e865db8": {
+      "kind": "audio",
+      "text": "热水",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5dc460684e865db8.wav",
+      "sha256": "78c87da2ed5c86d5b27bd203e60c31fe22420d488f02ce68a5a412bad4be7cc0",
+      "bytes": 131320
+    },
+    "aud_5f407c4c653e0735": {
+      "kind": "audio",
+      "text": "黄牛",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5f407c4c653e0735.wav",
+      "sha256": "de27dda1f8c2bf6e24f0c76002774c9ad2b8fe6abe149823ac94ba8762562a89",
+      "bytes": 129204
+    },
+    "aud_5f4f4fa1acd4be9c": {
+      "kind": "audio",
+      "text": "我们一起唱歌，一起说谢谢。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_5f4f4fa1acd4be9c.wav",
+      "sha256": "eb5805343e9dea171bb96000eddee223837926036c1d7f11a88658c9df4c29f6",
+      "bytes": 298548
+    },
+    "aud_6c871591fc2942f6": {
+      "kind": "audio",
+      "text": "我们",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_6c871591fc2942f6.wav",
+      "sha256": "9362164e603d1917366b36aa9a6e52723b6a197d91f504199137b3a30f9e3fe4",
+      "bytes": 112270
+    },
+    "aud_6cc3c4e8b4e3657c": {
+      "kind": "audio",
+      "text": "早上，我跑一跑，跳一跳。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_6cc3c4e8b4e3657c.wav",
+      "sha256": "ff9c01030ca9ce2af2ec227b5409e39fccfcfd30d6e43c856ac2396b768465c8",
+      "bytes": 283730
+    },
+    "aud_6d4e63efe65ba539": {
+      "kind": "audio",
+      "text": "汽车",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_6d4e63efe65ba539.wav",
+      "sha256": "c9255cf5a798c3f07d653e1ce4d1f698b6e583a981f70ebee5bc669271c2aa40",
+      "bytes": 127086
+    },
+    "aud_6f11cbd15cc97db2": {
+      "kind": "audio",
+      "text": "大家都很快乐。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_6f11cbd15cc97db2.wav",
+      "sha256": "c02a108114928aef3c6374369b66c8354f66771b017d2f662b15d52d53be370d",
+      "bytes": 190590
+    },
+    "aud_6f5df31b70ca6c7e": {
+      "kind": "audio",
+      "text": "我吃了鸡蛋，又吃了香甜的瓜。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_6f5df31b70ca6c7e.wav",
+      "sha256": "013ccc57001b3b8764f73d011b47ba2701c3f734fdd95fe94fa9ee48f85eca68",
+      "bytes": 313366
+    },
+    "aud_70d51d0093210301": {
+      "kind": "audio",
+      "text": "山羊",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_70d51d0093210301.wav",
+      "sha256": "be285194f20777bb82ced410ea86839d7f09552ef095382aeb38970d975da0f2",
+      "bytes": 131320
+    },
+    "aud_72d06b770c3f1715": {
+      "kind": "audio",
+      "text": "小猫和小狗是好朋友。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_72d06b770c3f1715.wav",
+      "sha256": "42531b5843c8923f29f7347679466e1e86286f0be6c11badc080e15eb17c2f96",
+      "bytes": 249862
+    },
+    "aud_74d1cb68122aeedb": {
+      "kind": "audio",
+      "text": "小猫和小狗是好朋友。小兔和小羊在草地上跑，小熊在旁边看。小鸟和小鱼也来了。小马、小牛和小鸭一起唱歌。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_74d1cb68122aeedb.wav",
+      "sha256": "ca3b5e50e60d7b0a885f2df4fd823123a1f95d8e28d76dd31e08aefdf75a0f8f",
+      "bytes": 1189720
+    },
+    "aud_7576bd4829b0b090": {
+      "kind": "audio",
+      "text": "白兔",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_7576bd4829b0b090.wav",
+      "sha256": "000ca43de1e00a09d23e3a28d0a9f5ce1d28473b6cdbd8c2c5ad6937c1a77986",
+      "bytes": 124970
+    },
+    "aud_77562e40ca13643e": {
+      "kind": "audio",
+      "text": "我们吃得真开心。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_77562e40ca13643e.wav",
+      "sha256": "fa078ae7c9b1723a40bd7a81aa8535c23c030e42682eb81603d89c2ee6037501",
+      "bytes": 194824
+    },
+    "aud_78df36cc655f00aa": {
+      "kind": "audio",
+      "text": "鸭子",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_78df36cc655f00aa.wav",
+      "sha256": "6571628941696df716efc54a1f1b989b39be91f79108558b0311b0fc273ba2d1",
+      "bytes": 124970
+    },
+    "aud_79636743e206ff26": {
+      "kind": "audio",
+      "text": "老师教我唱歌、读书，还教我数学。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_79636743e206ff26.wav",
+      "sha256": "bc08d8b6c7dc1bec5bba386cce86cf43567022ee34daaf3f0200e71558b71530",
+      "bytes": 368402
+    },
+    "aud_7d1603f8a36b723c": {
+      "kind": "audio",
+      "text": "晴天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_7d1603f8a36b723c.wav",
+      "sha256": "1734db70fdbdb1a5c0566c8da02fb8f2893a4f26c507604b1cb844291824b8bd",
+      "bytes": 127086
+    },
+    "aud_7fce032ede76f4bb": {
+      "kind": "audio",
+      "text": "大人",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_7fce032ede76f4bb.wav",
+      "sha256": "dd90a47e2ec645e44f7f5e7a993c3d0e68db926fadbc86f331a5bda303be840c",
+      "bytes": 118620
+    },
+    "aud_820a3c7ea84fe139": {
+      "kind": "audio",
+      "text": "快乐",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_820a3c7ea84fe139.wav",
+      "sha256": "f8f892dfb1e8432e46db7a4a010c87bc2b753e78968924c986a02407fdc49810",
+      "bytes": 118620
+    },
+    "aud_82786333e036ca1f": {
+      "kind": "audio",
+      "text": "我们是相亲相爱的一家人。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_82786333e036ca1f.wav",
+      "sha256": "13b787b7ea2962b4dbd24fce019b28be2487ff3e4354b076679b89aef79e127e",
+      "bytes": 258328
+    },
+    "aud_8389091ead6fedcd": {
+      "kind": "audio",
+      "text": "路灯",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8389091ead6fedcd.wav",
+      "sha256": "7d4d6c4028b8693c9004276c0497d18cbf53c9560d742bf8191774d67253f2f9",
+      "bytes": 116502
+    },
+    "aud_83a0df3caad1d4e0": {
+      "kind": "audio",
+      "text": "爸爸",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_83a0df3caad1d4e0.wav",
+      "sha256": "5905c7f600046cccebe2ddce3bb2b7ac92e83f6a47627b345ed5e3391a9ce473",
+      "bytes": 120736
+    },
+    "aud_8455dd4651c8cd0e": {
+      "kind": "audio",
+      "text": "妈妈",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8455dd4651c8cd0e.wav",
+      "sha256": "312246aed13b8b39a966cd1ecf8fc08590177ebe17ee5058e699f53abaf0494f",
+      "bytes": 118620
+    },
+    "aud_8a23950d78c02f94": {
+      "kind": "audio",
+      "text": "可爱",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8a23950d78c02f94.wav",
+      "sha256": "0262be0332ecf4322c333431547bee900458d70b3c9dd4467d37b4bda3108fa5",
+      "bytes": 118620
+    },
+    "aud_8bc692c672cae4bf": {
+      "kind": "audio",
+      "text": "月亮",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8bc692c672cae4bf.wav",
+      "sha256": "e42d10397dfd5237875df0ad3af5ed901476d3c2f893f4d9f65aa9fe5382fe47",
+      "bytes": 120736
+    },
+    "aud_8bff9246b388c610": {
+      "kind": "audio",
+      "text": "秋天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8bff9246b388c610.wav",
+      "sha256": "147e17241329834c80565d67ac96bc177747b225af8ad79877e78818d3a4a362",
+      "bytes": 127086
+    },
+    "aud_8c55dee8ddc3f250": {
+      "kind": "audio",
+      "text": "回答",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8c55dee8ddc3f250.wav",
+      "sha256": "d709aac87111ce2099fa8737e92e590e294d6a2f6117b84b3fac1418ea93d199",
+      "bytes": 120736
+    },
+    "aud_8d16ebe18675ba03": {
+      "kind": "audio",
+      "text": "哭声",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8d16ebe18675ba03.wav",
+      "sha256": "e1189b4b0e0648d9eac714cd902d16a7b42e1bee00933681990d8c8e122b9ce3",
+      "bytes": 124970
+    },
+    "aud_8e840732cca40f82": {
+      "kind": "audio",
+      "text": "小熊",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8e840732cca40f82.wav",
+      "sha256": "f33e9cea93e16ad1db40a423ecd617a34cec2bc51903ff4a468a51c8f63aeec4",
+      "bytes": 131320
+    },
+    "aud_8e8d185817406a83": {
+      "kind": "audio",
+      "text": "玩具",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_8e8d185817406a83.wav",
+      "sha256": "701896544a1ee80209c9cce208f7fb0cabd1c52382b33d2a88ccec7c4e52e1c3",
+      "bytes": 122854
+    },
+    "aud_9383cbde1880379a": {
+      "kind": "audio",
+      "text": "我走一走，看见小鸟在唱歌。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9383cbde1880379a.wav",
+      "sha256": "0768cd8805a0e6911630d2d7be5ea5521303b53423520571f0e9eba3f9f75860",
+      "bytes": 304898
+    },
+    "aud_972ff70066038904": {
+      "kind": "audio",
+      "text": "书本",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_972ff70066038904.wav",
+      "sha256": "20638cccc8fb2e7f76f32551da371a80141999ba09531a3e34d7df8a8e31f142",
+      "bytes": 129204
+    },
+    "aud_98fc3625ed4a2beb": {
+      "kind": "audio",
+      "text": "水牛",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_98fc3625ed4a2beb.wav",
+      "sha256": "479a4c337bd20e99e1cd1939763885e4bd5548287721ffc10c9f7463058e6866",
+      "bytes": 127086
+    },
+    "aud_9aca24a99e995338": {
+      "kind": "audio",
+      "text": "我用铅笔在纸上写字，也画画。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9aca24a99e995338.wav",
+      "sha256": "2a35e69a4749dd45d09ec148be21936f6272846fcd4dc697f659fe1a747f4759",
+      "bytes": 326066
+    },
+    "aud_9bec361f712eb979": {
+      "kind": "audio",
+      "text": "我有一个小小的心愿，想送给朋友一份礼物。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9bec361f712eb979.wav",
+      "sha256": "9658b84f272c3ba32a1154d37757a4679d3a3880e0545af0973a214bbbe7d358",
+      "bytes": 389570
+    },
+    "aud_9d426a4fe5ce2195": {
+      "kind": "audio",
+      "text": "金鱼",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9d426a4fe5ce2195.wav",
+      "sha256": "892366e5508aee4de32946b2b63ee73ec19f95eb3eb55c8107807ea501a250bb",
+      "bytes": 120736
+    },
+    "aud_9e9fc1463486df40": {
+      "kind": "audio",
+      "text": "水果",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9e9fc1463486df40.wav",
+      "sha256": "9d7fc6710db7e192ed2d490feda57363e4cd84e50f3a1fecf6f602dc323b23b6",
+      "bytes": 133438
+    },
+    "aud_9fa0a878dac40225": {
+      "kind": "audio",
+      "text": "飞鸟",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_9fa0a878dac40225.wav",
+      "sha256": "5c92af4ee60e1e235171f442484f39c936400eb3710fa5459af07cc24357169f",
+      "bytes": 131320
+    },
+    "aud_a0101a83ea40b669": {
+      "kind": "audio",
+      "text": "小雨落在小草、花朵和树上。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a0101a83ea40b669.wav",
+      "sha256": "a6643c84861ea8015b50f268498a2539ed20a8b61667f3c21609944478fdd051",
+      "bytes": 328182
+    },
+    "aud_a1f4e5fbf1c8bc5c": {
+      "kind": "audio",
+      "text": "妈妈煮了米饭，桌上还有青菜和肉。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a1f4e5fbf1c8bc5c.wav",
+      "sha256": "4763798a629750a77dd362d2d0b094e6e5b991e3f54461e50d2a15006164986c",
+      "bytes": 353584
+    },
+    "aud_a2400c20dd010f0f": {
+      "kind": "audio",
+      "text": "好看",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a2400c20dd010f0f.wav",
+      "sha256": "495c04b84324afafc306b8b7e45d67850a10f04cef529581b8e366e5b9ebac5c",
+      "bytes": 122854
+    },
+    "aud_a35085ba8baf4d65": {
+      "kind": "audio",
+      "text": "方方",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a35085ba8baf4d65.wav",
+      "sha256": "9ea93ad94484a2ca5faabc90051370c36da8fad090f88c0c2d103c87dcf6b2eb",
+      "bytes": 122854
+    },
+    "aud_a70baa25322126d4": {
+      "kind": "audio",
+      "text": "春天来了，天上飘着白云。小雨落在小草、花朵和树上。风吹过山，水里有月亮。我们抬头看天。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a70baa25322126d4.wav",
+      "sha256": "f79c8fe453e35cf3dd90bb3655630cfb998cb0dc179cf344dc1b32e12d098acb",
+      "bytes": 1064830
+    },
+    "aud_a948f3425adf98ba": {
+      "kind": "audio",
+      "text": "小狗",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_a948f3425adf98ba.wav",
+      "sha256": "78488a0e9dcd5b5a55be452a42b1a4039f1715a644585cc1886328f837b68659",
+      "bytes": 127086
+    },
+    "aud_aa410a4000d8b30f": {
+      "kind": "audio",
+      "text": "大风",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_aa410a4000d8b30f.wav",
+      "sha256": "f3155154fb66b79b711557bce339b126fd35fc87785c89f2b3ba816416bff63c",
+      "bytes": 122854
+    },
+    "aud_ac50bce8db78893a": {
+      "kind": "audio",
+      "text": "心愿",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_ac50bce8db78893a.wav",
+      "sha256": "d65cf742d2f95738a0cd2117b16fbfada0862afde5c6768fa90e17b395c58c84",
+      "bytes": 127086
+    },
+    "aud_af306e811bd65083": {
+      "kind": "audio",
+      "text": "小兔和小羊在草地上跑，小熊在旁边看。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_af306e811bd65083.wav",
+      "sha256": "fa9dbedced8c555a75970c6ef2b82b3d13d50eb891094f2e87ad9977f5719c1e",
+      "bytes": 421322
+    },
+    "aud_b116ca4fa42c5ff3": {
+      "kind": "audio",
+      "text": "画画",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b116ca4fa42c5ff3.wav",
+      "sha256": "1645f7c59c8c53a89c256ea2cf0a0acd6540a7b67d12a00ac1da85c6ae63920f",
+      "bytes": 124970
+    },
+    "aud_b208b471e48b951e": {
+      "kind": "audio",
+      "text": "青菜",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b208b471e48b951e.wav",
+      "sha256": "2b1a217c26eebc3fd178c3e9f338a8d15cb1c95550723769562d4fccc7c371aa",
+      "bytes": 124970
+    },
+    "aud_b3f262f3e41149d4": {
+      "kind": "audio",
+      "text": "做梦",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b3f262f3e41149d4.wav",
+      "sha256": "dad2713effd028cab868ed5ceebfe2a5648727f94cffd0fc32c88992199c5a69",
+      "bytes": 122854
+    },
+    "aud_b619697119c1c69a": {
+      "kind": "audio",
+      "text": "花朵",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b619697119c1c69a.wav",
+      "sha256": "e6e0a1830130e1751920e6556e39d4b73702153badd058c9a9970634c66c0fca",
+      "bytes": 124970
+    },
+    "aud_b756e613681891bc": {
+      "kind": "audio",
+      "text": "牛肉",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b756e613681891bc.wav",
+      "sha256": "0d23705341c5d8c42985799926fe07243a457ca7e14a248f92006618d0477389",
+      "bytes": 124970
+    },
+    "aud_b7577e210cd6b70e": {
+      "kind": "audio",
+      "text": "早上，天晴了。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b7577e210cd6b70e.wav",
+      "sha256": "3b2f3014bcf29b38f68093650905a21c8e0a94f8d8f45883528a40d46d57e1e8",
+      "bytes": 203292
+    },
+    "aud_b88ad55ddb0380fd": {
+      "kind": "audio",
+      "text": "月光",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_b88ad55ddb0380fd.wav",
+      "sha256": "0c122d7447bc23e98f2a1ebd457727bcdb731f56bd881e45bf15c2f5bd3a9e88",
+      "bytes": 120736
+    },
+    "aud_bc4535d1253950e1": {
+      "kind": "audio",
+      "text": "我有一本新书和一张白纸。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_bc4535d1253950e1.wav",
+      "sha256": "d1b9fca8ca2b504e6a3c84cdb1cf0fa96ebc80e5816b85514188800636d94c88",
+      "bytes": 287964
+    },
+    "aud_c01421f33e94c1ab": {
+      "kind": "audio",
+      "text": "我画了大大圆圆的太阳，又画了方方的小窗。我把太阳涂成红色和黄色。天是蓝蓝的，草是绿绿的。白白的小羊和黑黑的小狗在画里跑。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c01421f33e94c1ab.wav",
+      "sha256": "b1acb95d9607e546fbab123caa2ecec05018a5e9be2a9aa4cf321a2df8be2a9b",
+      "bytes": 1329430
+    },
+    "aud_c315935246e860fa": {
+      "kind": "audio",
+      "text": "大街",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c315935246e860fa.wav",
+      "sha256": "936df43a99a6c8e50a9732fd6347d4d615c4cef732b711df7a8460ddcef10ad6",
+      "bytes": 120736
+    },
+    "aud_c41d1add79105173": {
+      "kind": "audio",
+      "text": "睡觉",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c41d1add79105173.wav",
+      "sha256": "1d830cec64b1c23a8ae64dd9568842ca634aee40f3e45c381bacd9567fe98ae2",
+      "bytes": 129204
+    },
+    "aud_c5c4ed7a85c357c3": {
+      "kind": "audio",
+      "text": "马路",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c5c4ed7a85c357c3.wav",
+      "sha256": "f5fc90e3220df518b6815e246ae8ba4d495de19af671f07513c29ebad3dca0ed",
+      "bytes": 118620
+    },
+    "aud_c5ef709ad0fa571d": {
+      "kind": "audio",
+      "text": "爸爸牵着我的手，我们一起回家。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c5ef709ad0fa571d.wav",
+      "sha256": "65c14115aa14ab1b297be63f777641eb14c1c62b0eafb0151ad734f0f968aa54",
+      "bytes": 317598
+    },
+    "aud_c605c7d17ab681ad": {
+      "kind": "audio",
+      "text": "白云",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_c605c7d17ab681ad.wav",
+      "sha256": "6eb3fd9e9ca0725f6ea97dc6a0c627ee4d1de5d22d35c7622bcd8e25643c8fff",
+      "bytes": 122854
+    },
+    "aud_cd655ea55be6e40e": {
+      "kind": "audio",
+      "text": "米饭",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_cd655ea55be6e40e.wav",
+      "sha256": "df15446aa79203dcfc8ec88d3660c33e950e808fc9dc3de8be00f8ad81375ce1",
+      "bytes": 120736
+    },
+    "aud_ce5738ebe883ad05": {
+      "kind": "audio",
+      "text": "听话",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_ce5738ebe883ad05.wav",
+      "sha256": "45eaac130052a00c908ee341d31e888da7a10c2161f0deb95948ee02f0783d2d",
+      "bytes": 124970
+    },
+    "aud_ceaa276f2fa761be": {
+      "kind": "audio",
+      "text": "小马、小牛和小鸭一起唱歌。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_ceaa276f2fa761be.wav",
+      "sha256": "074313896e9dc1657599f81c09be019ebcc4a9489405e090a5ef1519b9fe7e4b",
+      "bytes": 321832
+    },
+    "aud_d0b5bb2ed1c78bb7": {
+      "kind": "audio",
+      "text": "花香",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d0b5bb2ed1c78bb7.wav",
+      "sha256": "8f43d67dea7e711cd08a96ab48bb1554899f9d044ff9724aa17bdd34400a8136",
+      "bytes": 127086
+    },
+    "aud_d24b89cc43fc970f": {
+      "kind": "audio",
+      "text": "写字",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d24b89cc43fc970f.wav",
+      "sha256": "ec5ceb86416cb42082b4edce7b536406456ee1b3defafd553e862e979a7684d7",
+      "bytes": 127086
+    },
+    "aud_d264d4ae845cd2e1": {
+      "kind": "audio",
+      "text": "小船",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d264d4ae845cd2e1.wav",
+      "sha256": "f46a8eb24f1b56d1bbb3fa8cb06816403a7ad1e5ad58a5f2d80925c6aee939f9",
+      "bytes": 131320
+    },
+    "aud_d421fdf4f77236b9": {
+      "kind": "audio",
+      "text": "我有一本新书和一张白纸。我用铅笔在纸上写字，也画画。老师教我唱歌、读书，还教我数学。我有问题就问，老师笑着回答。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d421fdf4f77236b9.wav",
+      "sha256": "22c4ef08964b61f6d433d02a46113e5a73ddf9d28a3327a249ed902db1423846",
+      "bytes": 1265926
+    },
+    "aud_d454620f7911fbc8": {
+      "kind": "audio",
+      "text": "早上，天晴了。春天来了，夏天热，秋天凉，冬天冷。冬天会下雪。晚上，我看星星和月亮。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d454620f7911fbc8.wav",
+      "sha256": "34e7dacf743fd89de0b8e2bfd0a057beebfd98906cfcaf3afeed73e7d85f9d0f",
+      "bytes": 1056362
+    },
+    "aud_d745b3afe96e77e1": {
+      "kind": "audio",
+      "text": "今夜星光闪闪，我梦见自己许愿。我有一个小小的心愿，想送给朋友一份礼物。我们一起唱歌，一起说谢谢。大家都很快乐。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d745b3afe96e77e1.wav",
+      "sha256": "ae7908a04ae9ec21955be552419466032bbd15e6dd1f90d65766a760db5837f5",
+      "bytes": 1204538
+    },
+    "aud_d7b3642ea9d3e514": {
+      "kind": "audio",
+      "text": "妈妈抱抱我，亲亲我的脸。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_d7b3642ea9d3e514.wav",
+      "sha256": "2db9fef8919308a43e15bdbac7f0385d4a330c364573ce3ff60b68de98fc60e6",
+      "bytes": 279496
+    },
+    "aud_da67361a95f047e5": {
+      "kind": "audio",
+      "text": "我笑一笑，不哭了。晚上，我玩了玩具就睡了。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_da67361a95f047e5.wav",
+      "sha256": "e4e1ea20d443c41ba3246d39d225748810607314f8c7d56bb0d774d399906872",
+      "bytes": 493294
+    },
+    "aud_da9b6a8c18139499": {
+      "kind": "audio",
+      "text": "送花",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_da9b6a8c18139499.wav",
+      "sha256": "1adc4222fc3e5303e69d43e4b70ee43ba3229ecda8e8ab6500f7596f6b297e84",
+      "bytes": 127086
+    },
+    "aud_daf90d21d9c3b8d8": {
+      "kind": "audio",
+      "text": "开心",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_daf90d21d9c3b8d8.wav",
+      "sha256": "8098d0e6f24b713b90c092594f663b4265f8abe43f24d55538e36f21938060e7",
+      "bytes": 122854
+    },
+    "aud_dc4d99fdeaa72198": {
+      "kind": "audio",
+      "text": "问好",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_dc4d99fdeaa72198.wav",
+      "sha256": "3261fdc3ee4cbfda71bcacc3d21915837139d12c59dceb7c035e78b6d658dc2c",
+      "bytes": 124970
+    },
+    "aud_dd3a93628fa839f2": {
+      "kind": "audio",
+      "text": "风吹过山，水里有月亮。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_dd3a93628fa839f2.wav",
+      "sha256": "129039c0ad715fdd16ba1b62db527fb29d1f118b798c4af328152ca641fd2176",
+      "bytes": 279496
+    },
+    "aud_df659f48b31ab375": {
+      "kind": "audio",
+      "text": "春天来了，天上飘着白云。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_df659f48b31ab375.wav",
+      "sha256": "be99af84af96726031ab02550e5bea2bf475ca244c302a40ba0417a23b609306",
+      "bytes": 302782
+    },
+    "aud_dfa8c006f873c693": {
+      "kind": "audio",
+      "text": "回家",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_dfa8c006f873c693.wav",
+      "sha256": "2fdf08c2eb2e6c219728396d358ad990098c9e0056d19988b6e0faafa70f0b1e",
+      "bytes": 122854
+    },
+    "aud_dfb11ff6df0cb34c": {
+      "kind": "audio",
+      "text": "蓝天",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_dfb11ff6df0cb34c.wav",
+      "sha256": "324038292f8b51dcd28c6d9b1ed202b41deeed159b15820239a98c8d2d670bae",
+      "bytes": 129204
+    },
+    "aud_e0a42de6082cc0dd": {
+      "kind": "audio",
+      "text": "早上",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_e0a42de6082cc0dd.wav",
+      "sha256": "415e76debbf6858e2683ccf2b488416d61e225550813fa4cf1404e379519db55",
+      "bytes": 122854
+    },
+    "aud_e1261d4ee1d95156": {
+      "kind": "audio",
+      "text": "看书",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_e1261d4ee1d95156.wav",
+      "sha256": "16b54c393f63a90edb6a1dca5fc186767f094b3c7705e1a1c1c6329d599f02f5",
+      "bytes": 127086
+    },
+    "aud_e812d6977279c918": {
+      "kind": "audio",
+      "text": "我画了大大圆圆的太阳，又画了方方的小窗。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_e812d6977279c918.wav",
+      "sha256": "4628b5c65acc3bd3a26acd8efd6dbbe5259aaefa16385755a22b03062c85c344",
+      "bytes": 410738
+    },
+    "aud_ee3bd350006436c9": {
+      "kind": "audio",
+      "text": "早上，我对爸爸妈妈说：你好。妈妈抱抱我，亲亲我的脸。爸爸牵着我的手，我们一起回家。我们是相亲相爱的一家人。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_ee3bd350006436c9.wav",
+      "sha256": "f88f5d369685772af3c5a42212ab0e46784d79aa339f17ebfb4b1c531ae2838b",
+      "bytes": 1147384
+    },
+    "aud_eebc6f87c7b011d8": {
+      "kind": "audio",
+      "text": "妈妈煮了米饭，桌上还有青菜和肉。我吃了鸡蛋，又吃了香甜的瓜。桌上的水果真好吃。我们吃得真开心。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_eebc6f87c7b011d8.wav",
+      "sha256": "61e2e144388474e1a9090821681f8abbfdb6039a86e5f0296f777087114dc11a",
+      "bytes": 1060596
+    },
+    "aud_efe611a6ba8bd6c9": {
+      "kind": "audio",
+      "text": "小鸟",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_efe611a6ba8bd6c9.wav",
+      "sha256": "77af1b112835842389634e144cdb4aa3b0e41b758b3c9eaf6693abf4e3eb5e99",
+      "bytes": 131320
+    },
+    "aud_f1b6733055b4e3e0": {
+      "kind": "audio",
+      "text": "花猫",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f1b6733055b4e3e0.wav",
+      "sha256": "89449725cc7f1da56197ebbc1914daa67bafe427f017d70d6b6a5d5b89cfa001",
+      "bytes": 122854
+    },
+    "aud_f2e9eab922ffeed9": {
+      "kind": "audio",
+      "text": "我把太阳涂成红色和黄色。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f2e9eab922ffeed9.wav",
+      "sha256": "d76c564cf3cee7b8c2f32a660a4d0b1b90dca0f3066e7e5c2e7dc277b6bc1fe1",
+      "bytes": 285846
+    },
+    "aud_f32ab87d5b82d343": {
+      "kind": "audio",
+      "text": "今夜星光闪闪，我梦见自己许愿。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f32ab87d5b82d343.wav",
+      "sha256": "79f089d01bd4419b081b72dadf6ab64b08e7402ce5a6a1c562b253f4bf357611",
+      "bytes": 355702
+    },
+    "aud_f3fb2b6e50e29900": {
+      "kind": "audio",
+      "text": "早上，我对爸爸妈妈说：你好。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f3fb2b6e50e29900.wav",
+      "sha256": "af891c7fb06ad580a0349b3437ab588b7221f400f41c303a73219fdd0a65de87",
+      "bytes": 326066
+    },
+    "aud_f7b7af93c3527b65": {
+      "kind": "audio",
+      "text": "圆圆",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f7b7af93c3527b65.wav",
+      "sha256": "dd038d1ef53b746bc66c5665421c3d4de99e80148b0c952188661e1be23951d0",
+      "bytes": 129204
+    },
+    "aud_f80e9ec0a92f92c3": {
+      "kind": "audio",
+      "text": "石桥",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f80e9ec0a92f92c3.wav",
+      "sha256": "4c34a072e559da6109f77f15116a953af9f4118cfe0c481e4b11fc7ecc308d72",
+      "bytes": 133438
+    },
+    "aud_f87fa80fa765a573": {
+      "kind": "audio",
+      "text": "抱抱",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_f87fa80fa765a573.wav",
+      "sha256": "5af19a98c505f90d48bb016395fb379399f184d5aca96a70c241b35ddb1c86f7",
+      "bytes": 118620
+    },
+    "aud_fc2f0fcb079bba5d": {
+      "kind": "audio",
+      "text": "前面",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "file": "audio/aud_fc2f0fcb079bba5d.wav",
+      "sha256": "f739ad4bb8e410e4a6d4851dbe15a5552be0727ec98a6c2b641ce759ac7ea758",
+      "bytes": 124970
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "levelId": "dd453548-c309-4292-bb67-c190d19b6ab1",
+  "title": "第三关 · 大自然",
+  "subtitle": "自然景物 · 复韵母 ai ei ao ou",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "春天来了，天上飘着白云。小雨落在小草、花朵和树上。风吹过山，水里有月亮。我们抬头看天。",
+    "fullAudioAssetId": "aud_a70baa25322126d4",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "春天来了，天上飘着白云。",
+        "tokens": [
+          {
+            "char": "春",
+            "pinyin": "chūn"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "来",
+            "pinyin": "lái"
+          },
+          {
+            "char": "了",
+            "pinyin": "le"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "飘",
+            "pinyin": "piāo"
+          },
+          {
+            "char": "着",
+            "pinyin": "zhe"
+          },
+          {
+            "char": "白",
+            "pinyin": "bái"
+          },
+          {
+            "char": "云",
+            "pinyin": "yún"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_df659f48b31ab375"
+      },
+      {
+        "id": "intro2",
+        "text": "小雨落在小草、花朵和树上。",
+        "tokens": [
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "雨",
+            "pinyin": "yǔ"
+          },
+          {
+            "char": "落",
+            "pinyin": "luò"
+          },
+          {
+            "char": "在",
+            "pinyin": "zài"
+          },
+          {
+            "char": "小",
+            "pinyin": "xiǎo"
+          },
+          {
+            "char": "草",
+            "pinyin": "cǎo"
+          },
+          {
+            "char": "、",
+            "pinyin": ""
+          },
+          {
+            "char": "花",
+            "pinyin": "huā"
+          },
+          {
+            "char": "朵",
+            "pinyin": "duǒ"
+          },
+          {
+            "char": "和",
+            "pinyin": "hé"
+          },
+          {
+            "char": "树",
+            "pinyin": "shù"
+          },
+          {
+            "char": "上",
+            "pinyin": "shàng"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_a0101a83ea40b669"
+      },
+      {
+        "id": "intro3",
+        "text": "风吹过山，水里有月亮。",
+        "tokens": [
+          {
+            "char": "风",
+            "pinyin": "fēng"
+          },
+          {
+            "char": "吹",
+            "pinyin": "chuī"
+          },
+          {
+            "char": "过",
+            "pinyin": "guò"
+          },
+          {
+            "char": "山",
+            "pinyin": "shān"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "水",
+            "pinyin": "shuǐ"
+          },
+          {
+            "char": "里",
+            "pinyin": "lǐ"
+          },
+          {
+            "char": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "char": "月",
+            "pinyin": "yuè"
+          },
+          {
+            "char": "亮",
+            "pinyin": "liang"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_dd3a93628fa839f2"
+      },
+      {
+        "id": "intro4",
+        "text": "我们抬头看天。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "抬",
+            "pinyin": "tái"
+          },
+          {
+            "char": "头",
+            "pinyin": "tóu"
+          },
+          {
+            "char": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "char": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_5a12dc9bf5334471"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "hua1",
+      "character": "花",
+      "pinyin": "huā",
+      "word": "花朵",
+      "wordTokens": [
+        {
+          "char": "花",
+          "pinyin": "huā"
+        },
+        {
+          "char": "朵",
+          "pinyin": "duǒ"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "huā",
+        "huá",
+        "huà"
+      ],
+      "pinyinToCharOptions": [
+        "花",
+        "草",
+        "树"
+      ],
+      "audioAssetId": "aud_b619697119c1c69a"
+    },
+    {
+      "id": "cao3",
+      "character": "草",
+      "pinyin": "cǎo",
+      "word": "青草",
+      "wordTokens": [
+        {
+          "char": "青",
+          "pinyin": "qīng"
+        },
+        {
+          "char": "草",
+          "pinyin": "cǎo"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "cǎo",
+        "cāo",
+        "cào"
+      ],
+      "pinyinToCharOptions": [
+        "草",
+        "花",
+        "树"
+      ],
+      "audioAssetId": "aud_48a30b2ca149c91b"
+    },
+    {
+      "id": "shu4",
+      "character": "树",
+      "pinyin": "shù",
+      "word": "大树",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "树",
+          "pinyin": "shù"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "shù",
+        "shū",
+        "shú"
+      ],
+      "pinyinToCharOptions": [
+        "树",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_13891e680b5d34be"
+    },
+    {
+      "id": "shan1",
+      "character": "山",
+      "pinyin": "shān",
+      "word": "高山",
+      "wordTokens": [
+        {
+          "char": "高",
+          "pinyin": "gāo"
+        },
+        {
+          "char": "山",
+          "pinyin": "shān"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "shān",
+        "shán",
+        "shàn"
+      ],
+      "pinyinToCharOptions": [
+        "山",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_570b509fc577579e"
+    },
+    {
+      "id": "shui3",
+      "character": "水",
+      "pinyin": "shuǐ",
+      "word": "河水",
+      "wordTokens": [
+        {
+          "char": "河",
+          "pinyin": "hé"
+        },
+        {
+          "char": "水",
+          "pinyin": "shuǐ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "shuǐ",
+        "shuī",
+        "shuì"
+      ],
+      "pinyinToCharOptions": [
+        "水",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_3a8155cf0b807b7c"
+    },
+    {
+      "id": "yun2",
+      "character": "云",
+      "pinyin": "yún",
+      "word": "白云",
+      "wordTokens": [
+        {
+          "char": "白",
+          "pinyin": "bái"
+        },
+        {
+          "char": "云",
+          "pinyin": "yún"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "yún",
+        "yūn",
+        "yǔn"
+      ],
+      "pinyinToCharOptions": [
+        "云",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_c605c7d17ab681ad"
+    },
+    {
+      "id": "yu3",
+      "character": "雨",
+      "pinyin": "yǔ",
+      "word": "下雨",
+      "wordTokens": [
+        {
+          "char": "下",
+          "pinyin": "xià"
+        },
+        {
+          "char": "雨",
+          "pinyin": "yǔ"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "yǔ",
+        "yū",
+        "yù"
+      ],
+      "pinyinToCharOptions": [
+        "雨",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_2edc08c2f6861e21"
+    },
+    {
+      "id": "feng1",
+      "character": "风",
+      "pinyin": "fēng",
+      "word": "大风",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "fēng",
+        "féng",
+        "fèng"
+      ],
+      "pinyinToCharOptions": [
+        "风",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_aa410a4000d8b30f"
+    },
+    {
+      "id": "tian1",
+      "character": "天",
+      "pinyin": "tiān",
+      "word": "蓝天",
+      "wordTokens": [
+        {
+          "char": "蓝",
+          "pinyin": "lán"
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "tiān",
+        "tián",
+        "tiàn"
+      ],
+      "pinyinToCharOptions": [
+        "天",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_dfb11ff6df0cb34c"
+    },
+    {
+      "id": "yue4",
+      "character": "月",
+      "pinyin": "yuè",
+      "word": "月亮",
+      "wordTokens": [
+        {
+          "char": "月",
+          "pinyin": "yuè"
+        },
+        {
+          "char": "亮",
+          "pinyin": "liang"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "自然",
+      "charToPinyinOptions": [
+        "yuè",
+        "yuē",
+        "yué"
+      ],
+      "pinyinToCharOptions": [
+        "月",
+        "花",
+        "草"
+      ],
+      "audioAssetId": "aud_8bc692c672cae4bf"
+    }
+  ]
+}

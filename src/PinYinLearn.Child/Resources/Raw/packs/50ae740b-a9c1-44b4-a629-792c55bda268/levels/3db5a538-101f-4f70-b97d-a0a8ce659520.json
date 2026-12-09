@@ -1,0 +1,544 @@
+{
+  "levelId": "3db5a538-101f-4f70-b97d-a0a8ce659520",
+  "title": "第一关 · 我的家",
+  "subtitle": "家人与问候 · 单韵母和四个声调",
+  "intro": {
+    "title": "故事导入",
+    "fullText": "早上，我对爸爸妈妈说：你好。妈妈抱抱我，亲亲我的脸。爸爸牵着我的手，我们一起回家。我们是相亲相爱的一家人。",
+    "fullAudioAssetId": "aud_ee3bd350006436c9",
+    "sentences": [
+      {
+        "id": "intro1",
+        "text": "早上，我对爸爸妈妈说：你好。",
+        "tokens": [
+          {
+            "char": "早",
+            "pinyin": "zǎo"
+          },
+          {
+            "char": "上",
+            "pinyin": "shang"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "对",
+            "pinyin": "duì"
+          },
+          {
+            "char": "爸",
+            "pinyin": "bà"
+          },
+          {
+            "char": "爸",
+            "pinyin": "ba"
+          },
+          {
+            "char": "妈",
+            "pinyin": "mā"
+          },
+          {
+            "char": "妈",
+            "pinyin": "ma"
+          },
+          {
+            "char": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "char": "：",
+            "pinyin": ""
+          },
+          {
+            "char": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "char": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_f3fb2b6e50e29900"
+      },
+      {
+        "id": "intro2",
+        "text": "妈妈抱抱我，亲亲我的脸。",
+        "tokens": [
+          {
+            "char": "妈",
+            "pinyin": "mā"
+          },
+          {
+            "char": "妈",
+            "pinyin": "ma"
+          },
+          {
+            "char": "抱",
+            "pinyin": "bào"
+          },
+          {
+            "char": "抱",
+            "pinyin": "bao"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "亲",
+            "pinyin": "qīn"
+          },
+          {
+            "char": "亲",
+            "pinyin": "qin"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "脸",
+            "pinyin": "liǎn"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_d7b3642ea9d3e514"
+      },
+      {
+        "id": "intro3",
+        "text": "爸爸牵着我的手，我们一起回家。",
+        "tokens": [
+          {
+            "char": "爸",
+            "pinyin": "bà"
+          },
+          {
+            "char": "爸",
+            "pinyin": "ba"
+          },
+          {
+            "char": "牵",
+            "pinyin": "qiān"
+          },
+          {
+            "char": "着",
+            "pinyin": "zhe"
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "手",
+            "pinyin": "shǒu"
+          },
+          {
+            "char": "，",
+            "pinyin": ""
+          },
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "起",
+            "pinyin": "qǐ"
+          },
+          {
+            "char": "回",
+            "pinyin": "huí"
+          },
+          {
+            "char": "家",
+            "pinyin": "jiā"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_c5ef709ad0fa571d"
+      },
+      {
+        "id": "intro4",
+        "text": "我们是相亲相爱的一家人。",
+        "tokens": [
+          {
+            "char": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "char": "们",
+            "pinyin": "men"
+          },
+          {
+            "char": "是",
+            "pinyin": "shì"
+          },
+          {
+            "char": "相",
+            "pinyin": "xiāng"
+          },
+          {
+            "char": "亲",
+            "pinyin": "qīn"
+          },
+          {
+            "char": "相",
+            "pinyin": "xiāng"
+          },
+          {
+            "char": "爱",
+            "pinyin": "ài"
+          },
+          {
+            "char": "的",
+            "pinyin": "de"
+          },
+          {
+            "char": "一",
+            "pinyin": "yì"
+          },
+          {
+            "char": "家",
+            "pinyin": "jiā"
+          },
+          {
+            "char": "人",
+            "pinyin": "rén"
+          },
+          {
+            "char": "。",
+            "pinyin": ""
+          }
+        ],
+        "audioAssetId": "aud_82786333e036ca1f"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ba4",
+      "character": "爸",
+      "pinyin": "bà",
+      "word": "爸爸",
+      "wordTokens": [
+        {
+          "char": "爸",
+          "pinyin": "bà"
+        },
+        {
+          "char": "爸",
+          "pinyin": "ba"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "家人",
+      "charToPinyinOptions": [
+        "bà",
+        "bā",
+        "bá"
+      ],
+      "pinyinToCharOptions": [
+        "爸",
+        "妈",
+        "我"
+      ],
+      "audioAssetId": "aud_83a0df3caad1d4e0"
+    },
+    {
+      "id": "ma1",
+      "character": "妈",
+      "pinyin": "mā",
+      "word": "妈妈",
+      "wordTokens": [
+        {
+          "char": "妈",
+          "pinyin": "mā"
+        },
+        {
+          "char": "妈",
+          "pinyin": "ma"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "家人",
+      "charToPinyinOptions": [
+        "mā",
+        "má",
+        "mà"
+      ],
+      "pinyinToCharOptions": [
+        "妈",
+        "爸",
+        "我"
+      ],
+      "audioAssetId": "aud_8455dd4651c8cd0e"
+    },
+    {
+      "id": "wo3",
+      "character": "我",
+      "pinyin": "wǒ",
+      "word": "我们",
+      "wordTokens": [
+        {
+          "char": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "char": "们",
+          "pinyin": "men"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "家人",
+      "charToPinyinOptions": [
+        "wǒ",
+        "wō",
+        "wò"
+      ],
+      "pinyinToCharOptions": [
+        "我",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_6c871591fc2942f6"
+    },
+    {
+      "id": "ni3",
+      "character": "你",
+      "pinyin": "nǐ",
+      "word": "你好",
+      "wordTokens": [
+        {
+          "char": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "问候",
+      "charToPinyinOptions": [
+        "nǐ",
+        "nī",
+        "nì"
+      ],
+      "pinyinToCharOptions": [
+        "你",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_414a72f0dadc2d80"
+    },
+    {
+      "id": "hao3",
+      "character": "好",
+      "pinyin": "hǎo",
+      "word": "好看",
+      "wordTokens": [
+        {
+          "char": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "char": "看",
+          "pinyin": "kàn"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "问候",
+      "charToPinyinOptions": [
+        "hǎo",
+        "hāo",
+        "hào"
+      ],
+      "pinyinToCharOptions": [
+        "好",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_a2400c20dd010f0f"
+    },
+    {
+      "id": "jia1",
+      "character": "家",
+      "pinyin": "jiā",
+      "word": "回家",
+      "wordTokens": [
+        {
+          "char": "回",
+          "pinyin": "huí"
+        },
+        {
+          "char": "家",
+          "pinyin": "jiā"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "家人",
+      "charToPinyinOptions": [
+        "jiā",
+        "jiá",
+        "jià"
+      ],
+      "pinyinToCharOptions": [
+        "家",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_dfa8c006f873c693"
+    },
+    {
+      "id": "ai4",
+      "character": "爱",
+      "pinyin": "ài",
+      "word": "可爱",
+      "wordTokens": [
+        {
+          "char": "可",
+          "pinyin": "kě"
+        },
+        {
+          "char": "爱",
+          "pinyin": "ài"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "感情",
+      "charToPinyinOptions": [
+        "ài",
+        "āi",
+        "ái"
+      ],
+      "pinyinToCharOptions": [
+        "爱",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_8a23950d78c02f94"
+    },
+    {
+      "id": "shou3",
+      "character": "手",
+      "pinyin": "shǒu",
+      "word": "小手",
+      "wordTokens": [
+        {
+          "char": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "char": "手",
+          "pinyin": "shǒu"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "身体",
+      "charToPinyinOptions": [
+        "shǒu",
+        "shōu",
+        "shòu"
+      ],
+      "pinyinToCharOptions": [
+        "手",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_4d418100639bda97"
+    },
+    {
+      "id": "bao4",
+      "character": "抱",
+      "pinyin": "bào",
+      "word": "抱抱",
+      "wordTokens": [
+        {
+          "char": "抱",
+          "pinyin": "bào"
+        },
+        {
+          "char": "抱",
+          "pinyin": "bao"
+        }
+      ],
+      "targetIndex": 0,
+      "category": "动作",
+      "charToPinyinOptions": [
+        "bào",
+        "bāo",
+        "báo"
+      ],
+      "pinyinToCharOptions": [
+        "抱",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_f87fa80fa765a573"
+    },
+    {
+      "id": "ren2",
+      "character": "人",
+      "pinyin": "rén",
+      "word": "大人",
+      "wordTokens": [
+        {
+          "char": "大",
+          "pinyin": "dà"
+        },
+        {
+          "char": "人",
+          "pinyin": "rén"
+        }
+      ],
+      "targetIndex": 1,
+      "category": "家人",
+      "charToPinyinOptions": [
+        "rén",
+        "rēn",
+        "rěn"
+      ],
+      "pinyinToCharOptions": [
+        "人",
+        "爸",
+        "妈"
+      ],
+      "audioAssetId": "aud_7fce032ede76f4bb"
+    }
+  ]
+}
